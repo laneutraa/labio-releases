@@ -6,6 +6,20 @@
 <title>LaBio — billing for Indian shops</title>
 <meta name="description" content="Bill in seconds, file GST without stress, and know your stock every evening — in Tamil or English, even when the internet is down.">
 <meta name="theme-color" content="#1f5f4f">
+<link rel="canonical" href="https://laneutraa.github.io/labio-releases/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="LaBio"><meta property="og:url" content="https://laneutraa.github.io/labio-releases/">
+<meta property="og:title" content="LaBio: Billing that keeps up with your counter."><meta property="og:description" content="Bill in seconds, file GST without stress, and know your stock every evening — in Tamil or English, even when the internet is down.">
+<meta property="og:image" content="https://laneutraa.github.io/labio-releases/assets/shot-billing.webp?v=1dcg3zu"><meta property="og:image:width" content="1600"><meta property="og:image:height" content="900">
+<meta name="twitter:card" content="summary_large_image">
+<script>(function () {
+  var T = [["leaf","#1f5f4f"],["night","#0d1a16"],["ocean","#1f4f8f"],["saffron","#9a3412"]], ok = function (v) { for (var i = 0; i < T.length; i++) if (T[i][0] === v) return T[i]; return null; };
+  var v = (/[?&]theme=([a-z]+)/.exec(location.search) || [])[1];
+  if (ok(v)) { try { localStorage.setItem('labio-site-theme', v); } catch (x) {} }
+  else { try { v = localStorage.getItem('labio-site-theme'); } catch (x) { v = null; } }
+  if (!ok(v)) v = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'night' : 'leaf';
+  if (v !== 'leaf') document.documentElement.setAttribute('data-theme', v);
+  var m = document.querySelector('meta[name="theme-color"]'); if (m) m.setAttribute('content', ok(v)[1]);
+})();</script>
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22lbs-bg%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%232f8a6f%22%2F%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%2317493c%22%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Crect%20x%3D%220.5%22%20y%3D%220.5%22%20width%3D%2231%22%20height%3D%2231%22%20rx%3D%227%22%20fill%3D%22url(%23lbs-bg)%22%2F%3E%3Cpath%20d%3D%22M6.6%203.6%20h12.8%20a1%201%200%200%201%201%201%20v20.6%20l-1.85%20-1.35%20-1.85%201.35%20-1.85%20-1.35%20-1.85%201.35%20-1.85%20-1.35%20-1.85%201.35%20-1.85%20-1.35%20-1.85%201.35%20v-20.6%20a1%201%200%200%201%201%20-1%20z%22%20fill%3D%22%23fff%22%2F%3E%3Cpath%20d%3D%22M7.4%206.4%20V12.6%20H10.6%20M11.9%2012.6%20L13.75%206.4%20L15.6%2012.6%20M12.6%2010.6%20H14.9%22%20stroke%3D%22%231f5f4f%22%20stroke-width%3D%221.9%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20fill%3D%22none%22%2F%3E%3Crect%20x%3D%227.2%22%20y%3D%2215.4%22%20width%3D%228.6%22%20height%3D%221.7%22%20rx%3D%22.85%22%20fill%3D%22%239cc7b9%22%2F%3E%3Ccircle%20cx%3D%2222.6%22%20cy%3D%2222.6%22%20r%3D%228.6%22%20fill%3D%22%2317493c%22%2F%3E%3Ccircle%20cx%3D%2222.6%22%20cy%3D%2222.6%22%20r%3D%227.1%22%20fill%3D%22%23fbbf24%22%2F%3E%3Cpath%20d%3D%22M19.3%2018.9%20h6.6%20M19.3%2021.2%20h6.6%20M20.5%2018.9%20c3.7%200%203.7%204.6%200%204.6%20h-1.2%20l5.4%204.4%22%20stroke%3D%22%237c4a03%22%20stroke-width%3D%221.6%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20fill%3D%22none%22%2F%3E%3C%2Fsvg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Hind+Madurai:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -15,7 +29,7 @@
 html { scroll-behavior: smooth; scroll-padding-top: calc(var(--bar) + 12px); }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 body { margin: 0; background: var(--page); color: var(--ink); font: 400 18px/1.6 'Hind Madurai', 'Nirmala UI', 'Segoe UI', system-ui, sans-serif; }
-a { color: var(--leaf); }
+a { color: var(--link, var(--leaf)); }
 img { max-width: 100%; }
 :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; border-radius: 4px; }
 .wrap { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
@@ -34,9 +48,9 @@ img { max-width: 100%; }
 .offer-left:empty { display: none; }
 .offer-strip a { color: #fff; background: var(--forest); font-weight: 600; text-decoration: none; padding: 5px 14px; border-radius: 8px; white-space: nowrap; }
 .offer-strip a:hover { background: #000; }
-.offer-badge { display: inline-flex; align-items: center; gap: 10px; margin: 0 0 18px; padding: 6px 14px 6px 8px; border-radius: 999px; background: #fdf0cf; border: 1px solid #f0cf7c; color: #5b3d00; font-size: 16px; }
+.offer-badge { display: inline-flex; align-items: center; gap: 10px; margin: 0 0 18px; padding: 6px 14px 6px 8px; border-radius: 999px; background: var(--gold-soft, #fdf0cf); border: 1px solid var(--gold-line, #f0cf7c); color: var(--gold-ink, #5b3d00); font-size: 16px; }
 .offer-badge svg { width: 28px; height: 28px; padding: 5px; border-radius: 50%; background: var(--gold); color: #2a1d00; flex: none; }
-.offer-plan { display: flex; align-items: center; gap: 14px; margin: 0 0 24px; padding: 14px 18px; background: #fdf0cf; border: 1px solid #f0cf7c; border-radius: 12px; color: #4a3200; }
+.offer-plan { display: flex; align-items: center; gap: 14px; margin: 0 0 24px; padding: 14px 18px; background: var(--gold-soft, #fdf0cf); border: 1px solid var(--gold-line, #f0cf7c); border-radius: 12px; color: var(--gold-ink, #4a3200); }
 .offer-plan svg { width: 34px; height: 34px; padding: 7px; border-radius: 50%; background: var(--gold); color: #2a1d00; flex: none; }
 .offer-plan p { margin: 0; }
 .dl-note b { color: var(--ink); }
@@ -56,14 +70,14 @@ img { max-width: 100%; }
 .skip:focus { top: 10px; }
 
 /* the bar at the top stays while you scroll; the link of the part you are reading is marked */
-.bar { position: sticky; top: 0; z-index: 20; background: rgba(243, 246, 244, .9); -webkit-backdrop-filter: saturate(1.4) blur(10px); backdrop-filter: saturate(1.4) blur(10px); border-bottom: 1px solid transparent; transition: border-color .2s, box-shadow .2s; }
+.bar { position: sticky; top: 0; z-index: 20; background: var(--barbg, rgba(243, 246, 244, .9)); -webkit-backdrop-filter: saturate(1.4) blur(10px); backdrop-filter: saturate(1.4) blur(10px); border-bottom: 1px solid transparent; transition: border-color .2s, box-shadow .2s; }
 .bar.scrolled { border-bottom-color: var(--line); box-shadow: 0 6px 20px -16px rgba(15, 58, 48, .5); }
 .bar .wrap { display: flex; align-items: center; gap: 20px; height: var(--bar); }
 .mark { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 22px; color: var(--ink); text-decoration: none; }
 .mark svg { width: 34px; height: 34px; }
 .links { margin-left: auto; display: flex; gap: 4px; }
 .links a { color: var(--mute); text-decoration: none; font-weight: 500; font-size: 16.5px; padding: 6px 12px; border-radius: 8px; }
-.links a:hover { color: var(--leaf); background: #e4ede9; }
+.links a:hover { color: var(--leaf); background: var(--t2, #e4ede9); }
 .links a[aria-current="true"] { color: var(--leaf); box-shadow: inset 0 -2px 0 var(--gold); border-radius: 0; }
 .bar-dl { font-weight: 600; font-size: 16px; color: #fff; background: var(--leaf); text-decoration: none; padding: 8px 16px; border-radius: 9px; white-space: nowrap; }
 .bar-dl:hover { background: var(--leaf-d); }
@@ -71,7 +85,7 @@ img { max-width: 100%; }
 .lang-btn:hover { border-color: var(--leaf); }
 html[lang="ta"] .offer-strip .ta { display: none; }
 html[lang="ta"] .hero h1 { font-size: clamp(34px, 4.4vw, 54px); }
-.to-top { position: fixed; left: 14px; bottom: 16px; z-index: 39; width: 48px; height: 48px; border-radius: 50%; border: 1px solid #c6d4cf; background: var(--paper); color: var(--leaf); display: none; place-items: center; cursor: pointer; box-shadow: 0 10px 24px -12px rgba(15, 58, 48, .6); }
+.to-top { position: fixed; left: 14px; bottom: 16px; z-index: 39; width: 48px; height: 48px; border-radius: 50%; border: 1px solid var(--frame, #c6d4cf); background: var(--paper); color: var(--leaf); display: none; place-items: center; cursor: pointer; box-shadow: 0 10px 24px -12px rgba(15, 58, 48, .6); }
 .to-top svg { width: 24px; height: 24px; }
 @media (max-width: 900px) { .to-top.show { display: grid; } }
 .menu-btn { display: none; margin-left: auto; font: inherit; font-weight: 600; font-size: 16px; color: var(--ink); background: var(--paper); border: 1px solid var(--line); border-radius: 9px; padding: 7px 12px; cursor: pointer; align-items: center; gap: 8px; }
@@ -80,7 +94,7 @@ html[lang="ta"] .hero h1 { font-size: clamp(34px, 4.4vw, 54px); }
 /* the heading beside the program itself, with a bill coming out of the printer */
 .lead { position: relative; overflow: hidden; }
 .lead::before { content: ''; position: absolute; inset: 0; pointer-events: none;
-  background: radial-gradient(circle at 1px 1px, rgba(31, 95, 79, .18) 1.3px, transparent 1.8px) 0 0 / 24px 24px;
+  background: radial-gradient(circle at 1px 1px, var(--dots, rgba(31, 95, 79, .18)) 1.3px, transparent 1.8px) 0 0 / 24px 24px;
   -webkit-mask: radial-gradient(ellipse 70% 80% at 80% 30%, #000, transparent 75%); mask: radial-gradient(ellipse 70% 80% at 80% 30%, #000, transparent 75%); }
 .hero { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 48px; align-items: center; padding: 56px 0 96px; }
 .hero--solo { grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); }
@@ -93,15 +107,15 @@ html[lang="ta"] .hero h1 { font-size: clamp(34px, 4.4vw, 54px); }
 .btn--main { background: var(--leaf); color: #fff; box-shadow: 0 10px 24px -14px rgba(23, 63, 53, .9); }
 .btn--main:hover { background: var(--leaf-d); border-color: var(--leaf-d); }
 .btn--alt { color: var(--leaf); background: var(--paper); }
-.btn--alt:hover { background: #e6efec; }
+.btn--alt:hover { background: var(--t3, #e6efec); }
 .dl-note { flex-basis: 100%; font-size: 15px; color: var(--mute); margin: 6px 0 0; }
 
-.win { background: var(--paper); border-radius: 12px; overflow: hidden; border: 1px solid #c6d4cf; box-shadow: 0 2px 0 rgba(255,255,255,.6) inset, 0 40px 80px -40px rgba(15, 58, 48, .55), 0 12px 24px -18px rgba(15, 58, 48, .4); }
-.win-bar { display: flex; align-items: center; justify-content: space-between; height: 32px; padding: 0 0 0 12px; background: #eef3f1; border-bottom: 1px solid #dbe5e1; font-size: 13px; color: #44534d; }
+.win { background: var(--paper); border-radius: 12px; overflow: hidden; border: 1px solid var(--frame, #c6d4cf); box-shadow: 0 2px 0 rgba(255,255,255,.6) inset, 0 40px 80px -40px rgba(15, 58, 48, .55), 0 12px 24px -18px rgba(15, 58, 48, .4); }
+.win-bar { display: flex; align-items: center; justify-content: space-between; height: 32px; padding: 0 0 0 12px; background: var(--winbar, #eef3f1); border-bottom: 1px solid var(--winbar-line, #dbe5e1); font-size: 13px; color: var(--winbar-ink, #44534d); }
 .win-t { display: flex; align-items: center; gap: 8px; }
 .win-i { width: 16px; height: 16px; }
 .win-c { display: flex; height: 100%; }
-.win-c svg { width: 44px; height: 100%; padding: 11px 17px; stroke: #44534d; stroke-width: 1; fill: none; }
+.win-c svg { width: 44px; height: 100%; padding: 11px 17px; stroke: var(--winbar-ink, #44534d); stroke-width: 1; fill: none; }
 .win img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: cover; object-position: left top; background: #f6f7f6; }
 
 .stage { position: relative; padding: 0 0 56px 64px; }
@@ -110,7 +124,7 @@ html[lang="ta"] .hero h1 { font-size: clamp(34px, 4.4vw, 54px); }
 .stage .receipt .shop { font-size: 12.5px; }
 .stage .receipt .ta, .stage .receipt .item small { font-size: 9px; }
 
-.receipt { justify-self: center; width: min(320px, 100%); background: var(--paper); padding: 26px 22px 34px; font: 400 13.5px/1.55 'IBM Plex Mono', Consolas, monospace; color: #222;
+.receipt { justify-self: center; width: min(320px, 100%); background: #fff; padding: 26px 22px 34px; font: 400 13.5px/1.55 'IBM Plex Mono', Consolas, monospace; color: #222;
   box-shadow: 0 1px 0 var(--line), 0 24px 48px -24px rgba(23, 63, 53, .45); transform: rotate(1.6deg); position: relative;
   -webkit-mask: radial-gradient(circle 6px at 50% 100%, transparent 98%, #000) 0 0 / 14px 100% repeat-x; mask: radial-gradient(circle 6px at 50% 100%, transparent 98%, #000) 0 0 / 14px 100% repeat-x; }
 .receipt .c { text-align: center; }
@@ -130,13 +144,13 @@ html[lang="ta"] .hero h1 { font-size: clamp(34px, 4.4vw, 54px); }
 .model { justify-self: center; width: min(460px, 100%); aspect-ratio: 1; margin: 0; position: relative; }
 .model img, .model model-viewer { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; --poster-color: transparent; background: transparent; }
 .model model-viewer { opacity: 0; transition: opacity .4s; } .model.ready model-viewer { opacity: 1; } .model.ready img { visibility: hidden; }
-.model-go { position: absolute; left: 50%; bottom: 8px; transform: translateX(-50%); font: inherit; font-size: 15px; font-weight: 600; color: var(--leaf); background: #fff; border: 2px solid var(--leaf); border-radius: 999px; padding: 6px 16px; cursor: pointer; }
-.model-go:hover { background: #e6efec; }
+.model-go { position: absolute; left: 50%; bottom: 8px; transform: translateX(-50%); font: inherit; font-size: 15px; font-weight: 600; color: var(--leaf); background: var(--paper); border: 2px solid var(--leaf); border-radius: 999px; padding: 6px 16px; cursor: pointer; }
+.model-go:hover { background: var(--t3, #e6efec); }
 
 .facts { list-style: none; margin: 0; padding: 22px 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; border-top: 1px solid var(--line); position: relative; }
 .facts li { display: flex; align-items: center; gap: 12px; font-weight: 600; font-size: 16.5px; line-height: 1.3; }
 .facts li span { font-weight: 400; color: var(--mute); display: block; font-size: 14.5px; }
-.facts svg, .facts .ta-i { flex: none; width: 40px; height: 40px; padding: 9px; border-radius: 10px; background: #e1ece8; color: var(--leaf); }
+.facts svg, .facts .ta-i { flex: none; width: 40px; height: 40px; padding: 9px; border-radius: 10px; background: var(--t1, #e1ece8); color: var(--leaf); }
 .facts .ta-i { display: grid; place-items: center; padding: 0; font-weight: 700; font-size: 19px; line-height: 1; }
 
 section { padding: 80px 0; }
@@ -146,21 +160,21 @@ section .intro { color: var(--mute); max-width: 40em; margin: 0 0 40px; font-siz
 
 /* "See LaBio at work": choose a screen on the left, the picture on the right; tap it to see it full size */
 .tour { background: var(--forest); color: #eef5f2; }
-.tour .intro { color: #b8d1c8; }
+.tour .intro { color: var(--tour-sub, #b8d1c8); }
 .tour-grid { display: grid; grid-template-columns: minmax(0, 330px) minmax(0, 1fr); gap: 36px; align-items: start; }
 .tabs { display: flex; flex-direction: column; gap: 6px; }
 .tabs button { font: inherit; text-align: left; color: inherit; background: transparent; border: 0; border-left: 3px solid transparent; border-radius: 0 10px 10px 0; padding: 12px 16px; cursor: pointer; }
 .tabs button b { display: block; font-size: 18px; font-weight: 600; }
-.tabs button span { display: none; font-size: 15px; line-height: 1.45; color: #a9c4ba; margin-top: 2px; }
+.tabs button span { display: none; font-size: 15px; line-height: 1.45; color: var(--tour-mute, #a9c4ba); margin-top: 2px; }
 .tabs button:hover { background: rgba(255, 255, 255, .05); }
 .tabs button[aria-selected="true"] { background: rgba(255, 255, 255, .09); border-left-color: var(--gold); }
-.tabs button[aria-selected="true"] span { display: block; color: #d9e8e2; }
+.tabs button[aria-selected="true"] span { display: block; color: var(--tour-on, #d9e8e2); }
 .panel { margin: 0; }
 .panel[hidden] { display: none; }
 .panel .win { border-color: #2c5a4e; box-shadow: 0 40px 80px -40px rgba(0, 0, 0, .7); }
 .zoom { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
 .panel figcaption { display: none; }
-.tour-nav { display: flex; align-items: center; gap: 14px; margin-top: 18px; color: #b8d1c8; font-size: 15px; }
+.tour-nav { display: flex; align-items: center; gap: 14px; margin-top: 18px; color: var(--tour-sub, #b8d1c8); font-size: 15px; }
 .tour-nav button { font: inherit; font-size: 15px; font-weight: 600; color: #fff; background: rgba(255, 255, 255, .08); border: 1px solid rgba(255, 255, 255, .18); border-radius: 999px; padding: 6px 16px; cursor: pointer; }
 .tour-nav button:hover { background: rgba(255, 255, 255, .16); }
 .tour-nav .hint { margin-left: auto; }
@@ -190,15 +204,15 @@ ol.steps span { color: var(--mute); font-size: 16.5px; }
 .plan--pick { border: 2px solid var(--leaf); box-shadow: 0 24px 40px -30px rgba(15, 58, 48, .6); }
 .plan h3 { margin: 0; font-size: 24px; }
 .plan-pcs { margin: 0; color: var(--mute); font-size: 16px; }
-.plan-flag { margin: 8px 0 0; display: inline-block; align-self: flex-start; background: #fbefd2; color: #7a5300; font-size: 14px; font-weight: 600; padding: 2px 10px; border-radius: 6px; }
+.plan-flag { margin: 8px 0 0; display: inline-block; align-self: flex-start; background: var(--gold-soft, #fbefd2); color: var(--gold-ink, #7a5300); font-size: 14px; font-weight: 600; padding: 2px 10px; border-radius: 6px; }
 .price { margin: 18px 0 0; font-size: 34px; font-weight: 700; line-height: 1.1; }
 .price small { font-size: 16px; font-weight: 500; color: var(--mute); }
-.price em { font-style: normal; font-size: 14px; font-weight: 600; color: var(--leaf); background: #e3f0eb; padding: 2px 8px; border-radius: 6px; margin-left: 8px; vertical-align: middle; }
+.price em { font-style: normal; font-size: 14px; font-weight: 600; color: var(--leaf); background: var(--t4, #e3f0eb); padding: 2px 8px; border-radius: 6px; margin-left: 8px; vertical-align: middle; }
 .price--ask { font-size: 26px; }
 body[data-period="month"] .price .y, body[data-period="year"] .price .m { display: none; }
 .gst { margin: 2px 0 0; font-size: 14px; color: var(--mute); }
 .plan ul { list-style: none; padding: 0; margin: 18px 0 0; font-size: 16px; }
-.plan li { padding: 6px 0 6px 26px; position: relative; border-top: 1px solid #edf2f0; }
+.plan li { padding: 6px 0 6px 26px; position: relative; border-top: 1px solid var(--row, #edf2f0); }
 .plan li::before { content: ''; position: absolute; left: 4px; top: 14px; width: 10px; height: 6px; border-left: 2px solid var(--leaf); border-bottom: 2px solid var(--leaf); transform: rotate(-45deg); }
 .plans-note { margin: 22px 0 0; color: var(--mute); font-size: 16px; }
 
@@ -206,7 +220,7 @@ body[data-period="month"] .price .y, body[data-period="year"] .price .m { displa
 .faq details { border-bottom: 1px solid var(--line); padding: 16px 0; }
 .faq summary { font-weight: 600; font-size: 19px; cursor: pointer; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
 .faq summary::-webkit-details-marker { display: none; }
-.faq summary::after { content: '+'; flex: none; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: #e1ece8; color: var(--leaf); font-weight: 700; }
+.faq summary::after { content: '+'; flex: none; width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center; background: var(--t1, #e1ece8); color: var(--leaf); font-weight: 700; }
 .faq details[open] summary::after { content: '−'; }
 .faq p { color: var(--mute); margin: 10px 0 0; }
 
@@ -214,14 +228,14 @@ body[data-period="month"] .price .y, body[data-period="year"] .price .m { displa
 .ask form { background: var(--paper); border: 1px solid var(--line); border-radius: 16px; padding: 28px; display: grid; grid-template-columns: 1fr 1fr; gap: 16px 18px; }
 .ask label { display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 15px; }
 .ask label.wide { grid-column: 1 / -1; }
-.ask input, .ask select, .ask textarea { font: inherit; font-weight: 400; font-size: 17px; padding: 10px 12px; border: 1px solid #b9c9c3; border-radius: 8px; background: #fbfdfc; color: var(--ink); width: 100%; }
+.ask input, .ask select, .ask textarea { font: inherit; font-weight: 400; font-size: 17px; padding: 10px 12px; border: 1px solid var(--field-line, #b9c9c3); border-radius: 8px; background: var(--field, #fbfdfc); color: var(--ink); width: 100%; }
 .ask textarea { min-height: 110px; resize: vertical; }
 .ask input:focus, .ask select:focus, .ask textarea:focus { outline: 2px solid var(--leaf); outline-offset: 0; border-color: var(--leaf); }
 .ask .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 .ask button { grid-column: 1 / -1; justify-self: start; font: inherit; font-weight: 600; font-size: 18px; background: var(--leaf); color: #fff; border: 0; border-radius: 10px; padding: 13px 26px; cursor: pointer; }
 .ask button:hover { background: var(--leaf-d); } .ask button[disabled] { opacity: .6; cursor: progress; }
 .ask .status { grid-column: 1 / -1; margin: 0; font-size: 16px; min-height: 1.6em; }
-.ask .status.ok { color: var(--leaf); font-weight: 600; } .ask .status.err { color: #a12b2b; }
+.ask .status.ok { color: var(--leaf); font-weight: 600; } .ask .status.err { color: var(--bad, #a12b2b); }
 .ask aside p { color: var(--mute); }
 .contact { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; background: var(--leaf); color: #fff; border-radius: 18px; padding: 40px 44px; margin-top: 16px; }
 .contact h2 { margin: 0 0 6px; }
@@ -237,7 +251,7 @@ footer nav a { color: var(--mute); }
 .labi-fig { position: relative; width: 70px; height: 74px; display: block; filter: drop-shadow(0 10px 14px rgba(15, 58, 48, .35)); }
 .labi-svg { width: 70px; height: 74px; overflow: visible; }
 .labi-svg * { transform-box: fill-box; }
-.labi-say { order: -1; margin-bottom: 40px; font-weight: 600; font-size: 16px; color: var(--ink); background: var(--paper); border: 1px solid #c6d4cf; border-radius: 14px 14px 4px 14px; padding: 8px 14px; box-shadow: 0 10px 24px -14px rgba(15, 58, 48, .6); white-space: nowrap; }
+.labi-say { order: -1; margin-bottom: 40px; font-weight: 600; font-size: 16px; color: var(--ink); background: var(--paper); border: 1px solid var(--frame, #c6d4cf); border-radius: 14px 14px 4px 14px; padding: 8px 14px; box-shadow: 0 10px 24px -14px rgba(15, 58, 48, .6); white-space: nowrap; }
 .chat-open:hover .labi-say, .chat-open:focus-visible .labi-say { border-color: var(--leaf); color: var(--leaf); }
 @media (prefers-reduced-motion: no-preference) {
   .labi-svg .lb-body { animation: lb-bob 3s ease-in-out infinite; }
@@ -251,8 +265,16 @@ footer nav a { color: var(--mute); }
   @keyframes lb-wave-now { 0%,100% { transform: rotate(0) } 25%,75% { transform: rotate(-40deg) } 50% { transform: rotate(-10deg) } }
   @keyframes lb-glow { 0%,100% { opacity: 1 } 50% { opacity: .45 } }
 }
+/* Labi's faces: the page's motion script moves the pupils toward the pointer and sets data-mood for a moment after a press */
+.labi-svg .lb-pupil { transition: transform .18s ease-out; }
+.labi-svg .lb-mouth-big, .labi-svg .lb-mouth-o { opacity: 0; }
+.labi-svg[data-mood="happy"] .lb-mouth, .labi-svg[data-mood="wink"] .lb-mouth, .labi-svg[data-mood="wow"] .lb-mouth { opacity: 0; }
+.labi-svg[data-mood="happy"] .lb-mouth-big, .labi-svg[data-mood="wink"] .lb-mouth-big, .labi-svg[data-mood="wow"] .lb-mouth-o { opacity: 1; }
+.labi-svg[data-mood="wink"] .lb-eye-l { transform-origin: center; transform: scaleY(.12); animation: none; }
+.labi-svg[data-mood="wow"] .lb-eye { transform-origin: center; transform: scale(1.12); animation: none; }
+.labi-svg[data-mood="happy"] .lb-eye { transform-origin: center; transform: scaleY(.8) translateY(-1px); animation: none; }
 .chat-head .labi-svg { width: 38px; height: 40px; flex: none; margin-right: 4px; }
-.chat { position: fixed; right: 20px; bottom: 20px; z-index: 41; padding: 0; margin: 0; width: min(400px, calc(100vw - 40px)); height: min(620px, calc(100vh - 100px)); display: flex; flex-direction: column; background: var(--paper); border: 1px solid #c6d4cf; border-radius: 16px; overflow: hidden; box-shadow: 0 40px 80px -30px rgba(15, 58, 48, .6); }
+.chat { position: fixed; right: 20px; bottom: 20px; z-index: 41; padding: 0; margin: 0; width: min(400px, calc(100vw - 40px)); height: min(620px, calc(100vh - 100px)); display: flex; flex-direction: column; background: var(--paper); border: 1px solid var(--frame, #c6d4cf); border-radius: 16px; overflow: hidden; box-shadow: 0 40px 80px -30px rgba(15, 58, 48, .6); }
 .chat[hidden] { display: none; }
 .chat-head { display: flex; align-items: center; gap: 6px; padding: 12px 10px 12px 16px; background: var(--forest); color: #fff; }
 .chat-head div { flex: 1; min-width: 0; }
@@ -266,7 +288,7 @@ footer nav a { color: var(--mute); }
 .msg.bot { align-self: flex-start; background: var(--paper); border: 1px solid var(--line); border-bottom-left-radius: 4px; }
 .msg.me { align-self: flex-end; background: var(--leaf); color: #fff; border-bottom-right-radius: 4px; }
 .msg .acts { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
-.msg .acts a, .msg .acts button { font: inherit; font-size: 14.5px; font-weight: 600; color: var(--leaf); background: #e6efec; border: 1px solid #c9dbd4; border-radius: 999px; padding: 4px 12px; text-decoration: none; cursor: pointer; }
+.msg .acts a, .msg .acts button { font: inherit; font-size: 14.5px; font-weight: 600; color: var(--leaf); background: var(--t3, #e6efec); border: 1px solid var(--acts-line, #c9dbd4); border-radius: 999px; padding: 4px 12px; text-decoration: none; cursor: pointer; }
 .msg .acts .go { background: var(--leaf); color: #fff; border-color: var(--leaf); }
 .msg .acts button:disabled { opacity: .45; cursor: default; }
 .msg dl { margin: 6px 0 0; display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; font-size: 15px; }
@@ -275,7 +297,7 @@ footer nav a { color: var(--mute); }
 .chat-chips button { flex: none; font: inherit; font-size: 14.5px; font-weight: 500; color: var(--ink); background: var(--paper); border: 1px solid var(--line); border-radius: 999px; padding: 5px 12px; cursor: pointer; }
 .chat-chips button:hover { border-color: var(--leaf); color: var(--leaf); }
 .chat-in { display: flex; gap: 6px; align-items: center; padding: 10px; border-top: 1px solid var(--line); background: var(--paper); }
-.chat-in input { flex: 1; min-width: 0; font: inherit; font-size: 16px; padding: 10px 12px; border: 1px solid #b9c9c3; border-radius: 10px; background: #fbfdfc; color: var(--ink); }
+.chat-in input { flex: 1; min-width: 0; font: inherit; font-size: 16px; padding: 10px 12px; border: 1px solid var(--field-line, #b9c9c3); border-radius: 10px; background: var(--field, #fbfdfc); color: var(--ink); }
 .chat-in input:focus { outline: 2px solid var(--leaf); outline-offset: 0; border-color: var(--leaf); }
 .chat-in button { flex: none; width: 42px; height: 42px; display: grid; place-items: center; border-radius: 10px; border: 1px solid var(--line); background: var(--paper); color: var(--leaf); cursor: pointer; }
 .chat-in button svg { width: 22px; height: 22px; }
@@ -288,6 +310,136 @@ footer nav a { color: var(--mute); }
   .chat-open { right: 10px; bottom: 10px; } .labi-say { display: none; }
   .chat { right: 0; bottom: 0; width: 100vw; height: 100%; max-height: none; border-radius: 0; border: 0; }
 }
+
+html[data-theme="ocean"] { --leaf: #1f4f8f; --leaf-d: #173d70; --forest: #0f2a4a; --sage: #8fb0d0; --page: #f2f5f9; --line: #d3dce8; --mute: #4f5a68; --ink: #141c26;
+  --t1: #e1e8f2; --t2: #e4eaf3; --t3: #e6ecf5; --t4: #e3ebf6; --frame: #c6d0de; --row: #edf1f6; --field-line: #b9c5d6; --winbar: #eef2f7; --winbar-line: #dbe2ec; --barbg: rgba(242, 245, 249, .9); --acts-line: #c9d5e4; --tour-sub: #b8c9de; --tour-mute: #a9bcd3; --tour-on: #d9e3ef; --dots: rgba(31, 79, 143, .18); --glow: rgba(31, 79, 143, .16); }
+html[data-theme="saffron"] { --leaf: #9a3412; --leaf-d: #7c2d12; --forest: #3b1d0e; --sage: #e0b48f; --page: #faf6f1; --line: #e8dacb; --mute: #6b5a4c; --ink: #22170f;
+  --t1: #f3e7dc; --t2: #f5ebe1; --t3: #f6ece2; --t4: #f5e6d8; --frame: #e0cdbb; --row: #f3ece4; --field-line: #d6c1ad; --winbar: #f7f0e8; --winbar-line: #eadccd; --barbg: rgba(250, 246, 241, .9); --acts-line: #e6d3c0; --tour-sub: #e3c9b4; --tour-mute: #d4b8a2; --tour-on: #f1e2d5; --dots: rgba(154, 52, 18, .16); --glow: rgba(194, 65, 12, .14); }
+html[data-theme="night"] { color-scheme: dark; --leaf: #237a5f; --leaf-d: #1b644d; --link: #5cc7a3; --forest: #0a231d; --sage: #3f7f6c; --gold: #e9ad2c; --page: #0d1a16; --paper: #14251f; --ink: #e6f0ec; --mute: #9db3aa; --line: #24403a;
+  --t1: #1c3a31; --t2: #1a332c; --t3: #1d3a32; --t4: #1c3a31; --frame: #2a4a41; --row: #1d332c; --field: #0f1f1a; --field-line: #355a4f; --gold-soft: rgba(227, 162, 26, .14); --gold-line: rgba(227, 162, 26, .45); --gold-ink: #f3cf7a;
+  --winbar: #1a2e28; --winbar-line: #24403a; --winbar-ink: #b7c9c2; --acts-line: #2f5247; --bad: #f2a5a5; --barbg: rgba(13, 26, 22, .86); --dots: rgba(92, 199, 163, .14); --glow: rgba(43, 138, 108, .22); }
+html[data-theme="night"] .btn--alt, html[data-theme="night"] .lang-btn, html[data-theme="night"] .links a:hover, html[data-theme="night"] .links a[aria-current="true"],
+html[data-theme="night"] .faq summary::after, html[data-theme="night"] .facts svg, html[data-theme="night"] .facts .ta-i, html[data-theme="night"] .price em, html[data-theme="night"] .period button[aria-pressed="false"],
+html[data-theme="night"] .model-go, html[data-theme="night"] .msg .acts a:not(.go), html[data-theme="night"] .msg .acts button:not(.go), html[data-theme="night"] .chat-in button:not([type="submit"]),
+html[data-theme="night"] .chat-open:hover .labi-say, html[data-theme="night"] .to-top, html[data-theme="night"] .hero h1 span[lang], html[data-theme="night"] .chat-chips button:hover, html[data-theme="night"] .ask .status.ok { color: var(--link); }
+html[data-theme="night"] .period { border-color: var(--link); }
+html[data-theme="night"] .btn--alt { border-color: var(--link); }
+html[data-theme="night"] .plan--pick { border-color: var(--link); }
+html[data-theme="night"] .contact a.mail, html[data-theme="night"] .offer-strip a, html[data-theme="night"] .bar-dl, html[data-theme="night"] .btn--main { color: #fff; }
+html[data-theme="night"] .offer-strip { color: #2a1d00; }
+html[data-theme="night"] .offer-strip a { background: #0a231d; }
+html[data-theme="night"] .ask input, html[data-theme="night"] .ask select, html[data-theme="night"] .ask textarea, html[data-theme="night"] .chat-in input { color: var(--ink); }
+html[data-theme="night"] .win { box-shadow: 0 40px 80px -40px rgba(0, 0, 0, .8); }
+html[data-theme="night"] .contact { background: #17463a; }
+html[data-theme="night"] .labi-fig { filter: drop-shadow(0 10px 14px rgba(0, 0, 0, .5)); }
+html[data-theme="night"] .receipt { box-shadow: 0 24px 48px -24px rgba(0, 0, 0, .8); }
+
+/* the colour picker beside the language button */
+.theme-wrap { position: relative; flex: none; }
+.theme-btn { width: 38px; height: 38px; border-radius: 50%; border: 1px solid var(--line); background: var(--paper); padding: 6px; cursor: pointer; display: grid; place-items: center; }
+.theme-btn .sw { display: block; width: 100%; height: 100%; border-radius: 50%; background: conic-gradient(var(--leaf) 0 40%, var(--gold) 0 70%, var(--sage) 0); }
+.theme-btn:hover, .theme-btn[aria-expanded="true"] { border-color: var(--leaf); box-shadow: 0 0 0 4px var(--t2, #e4ede9); }
+.theme-pop { position: absolute; left: 0; top: calc(100% + 10px); z-index: 70; min-width: 210px; background: var(--paper); color: var(--ink); border: 1px solid var(--line); border-radius: 14px; padding: 6px; box-shadow: 0 24px 48px -20px rgba(15, 58, 48, .45); }
+.theme-pop[hidden] { display: none; }
+.theme-pop p { margin: 4px 10px 6px; font-size: 13.5px; font-weight: 600; color: var(--mute); }
+.theme-pop button { display: flex; align-items: center; gap: 10px; width: 100%; border: 0; background: none; color: var(--ink); font: inherit; font-size: 16px; text-align: left; padding: 8px 10px; border-radius: 9px; cursor: pointer; }
+.theme-pop button:hover { background: var(--t2, #e4ede9); }
+.theme-pop button[aria-pressed="true"] { background: var(--t2, #e4ede9); font-weight: 600; }
+.theme-pop button[aria-pressed="true"]::after { content: '✓'; margin-left: auto; color: var(--link, var(--leaf)); }
+.theme-pop i { width: 22px; height: 22px; border-radius: 50%; flex: none; border: 1px solid rgba(0, 0, 0, .15); }
+@media (max-width: 900px) { .theme-pop { left: auto; right: 0; } }
+@media (max-width: 560px) { .bar .wrap { gap: 10px; } .theme-btn { width: 36px; height: 36px; } }
+@media (max-width: 420px) { .menu-btn { padding: 7px 9px; } .menu-btn > span { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; } .lang-btn { padding: 6px 10px; } .mark { font-size: 20px; } }
+
+.fx-progress { position: fixed; left: 0; top: 0; right: 0; height: 3px; z-index: 60; transform: scaleX(0); transform-origin: 0 50%; pointer-events: none; background: linear-gradient(90deg, var(--leaf), var(--gold), var(--sage)); }
+.lead { isolation: isolate; }
+.lead::after { content: ''; position: absolute; z-index: -1; inset: -10% -5% auto auto; width: 70%; height: 90%; pointer-events: none; border-radius: 50%; filter: blur(40px);
+  background: radial-gradient(circle at 30% 40%, var(--glow, rgba(31, 95, 79, .16)), transparent 60%), radial-gradient(circle at 70% 60%, rgba(227, 162, 26, .14), transparent 55%); }
+.feats > div { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 20px 22px 22px; }
+.band .feats > div { background: var(--page); }
+.feats { row-gap: 18px; column-gap: 18px; }
+.feats dd { padding-left: 22px; }
+
+/* words rise in, one after another */
+.fx .words .w { display: inline-block; }
+.fx .hero h1.words .w { animation: fxWord .7s cubic-bezier(.2, .8, .2, 1) both; animation-delay: calc(var(--i) * 60ms + 60ms); }
+.fx .hero h1 span[lang] .w { background: linear-gradient(90deg, var(--link, var(--leaf)), var(--gold), var(--link, var(--leaf))) 0 0 / 300% 100%; -webkit-background-clip: text; background-clip: text; color: transparent;
+  animation: fxWord .7s cubic-bezier(.2, .8, .2, 1) both, fxShift 7s linear infinite; animation-delay: calc(var(--i) * 60ms + 60ms), 0s; }
+.fx h2.words .w { opacity: 0; translate: 0 .5em; transition: opacity .55s ease, translate .6s cubic-bezier(.2, .8, .2, 1); transition-delay: calc(var(--i) * 45ms); }
+.fx h2.words.in .w { opacity: 1; translate: 0 0; }
+@keyframes fxWord { from { opacity: 0; transform: translateY(.6em) rotate(2deg); filter: blur(4px); } to { opacity: 1; transform: none; filter: none; } }
+@keyframes fxShift { to { background-position: 300% 0; } }
+.fx .hero .lede, .fx .hero .dl, .fx .hero .offer-badge { animation: fxUp .7s cubic-bezier(.2, .8, .2, 1) both; animation-delay: .35s; }
+.fx .hero .dl { animation-delay: .5s; }
+.fx .hero .offer-badge { animation-name: fxPop; animation-delay: 0s; }
+@keyframes fxUp { from { opacity: 0; translate: 0 18px; } to { opacity: 1; translate: 0 0; } }
+@keyframes fxPop { from { opacity: 0; transform: scale(.85); } to { opacity: 1; transform: none; } }
+
+/* parts appear as you scroll to them */
+.fx .rv { opacity: 0; translate: 0 26px; transition: opacity .7s ease, translate .8s cubic-bezier(.2, .8, .2, 1), transform .25s ease, box-shadow .25s ease, border-color .25s ease; transition-delay: var(--d, 0ms), var(--d, 0ms), 0s, 0s, 0s; }
+.fx .rv.in { opacity: 1; translate: 0 0; }
+
+/* the hero: a soft glow drifts, the printed bill floats, and with a mouse the picture moves a little in depth */
+.fx .lead::after { animation: fxDrift 14s ease-in-out infinite alternate; }
+@keyframes fxDrift { from { transform: translate(0, 0) scale(1); } to { transform: translate(-60px, 40px) scale(1.12); } }
+.fx .stage .slip { animation: fxFloat 6s ease-in-out 1.8s infinite; translate: calc(var(--px, 0) * 26px) calc(var(--py, 0) * 26px); transition: translate .4s ease-out; }
+.fx .stage .win { translate: calc(var(--px, 0) * -10px) calc(var(--py, 0) * -10px); transition: translate .4s ease-out; }
+@keyframes fxFloat { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+.fx .facts svg, .fx .facts .ta-i { transition: transform .35s cubic-bezier(.2, .8, .2, 1); }
+.fx .facts li:hover svg, .fx .facts li:hover .ta-i { transform: rotate(-8deg) scale(1.1); }
+
+/* the dark screens band: two soft lights drift behind the pictures */
+.fx .tour { position: relative; overflow: hidden; isolation: isolate; }
+.fx .tour::before, .fx .tour::after { content: ''; position: absolute; z-index: -1; width: 520px; height: 520px; border-radius: 50%; filter: blur(60px); pointer-events: none; }
+.fx .tour::before { left: -160px; top: -120px; background: rgba(227, 162, 26, .16); animation: fxDrift 12s ease-in-out infinite alternate; }
+.fx .tour::after { right: -180px; bottom: -200px; background: rgba(143, 191, 176, .18); animation: fxDrift 15s ease-in-out infinite alternate-reverse; }
+.fx .panel:not([hidden]) { animation: fxPanel .45s cubic-bezier(.2, .8, .2, 1); }
+@keyframes fxPanel { from { opacity: 0; translate: 14px 0; } to { opacity: 1; translate: 0 0; } }
+.fx .faq details[open] p { animation: fxUp .4s cubic-bezier(.2, .8, .2, 1); }
+
+/* buttons: a ripple where you tap, a shine across the main button, and with a mouse they lean toward the pointer */
+.fx .btn, .fx .bar-dl, .fx .period button, .fx .ask button, .fx .lang-btn, .fx .tour-nav button, .fx .claim, .fx .theme-btn { position: relative; }
+.fx .btn, .fx .bar-dl { transition: translate .25s cubic-bezier(.2, .8, .2, 1), background-color .2s ease, background-position .7s ease, box-shadow .2s ease; }
+.fx-rip { position: absolute; inset: 0; border-radius: inherit; overflow: hidden; pointer-events: none; }
+.fx-rip i { position: absolute; border-radius: 50%; background: currentColor; opacity: .25; transform: scale(0); animation: fxRipple .6s ease-out forwards; }
+@keyframes fxRipple { to { transform: scale(1); opacity: 0; } }
+.fx .btn--main, .fx .bar-dl, .fx .ask button { background-image: linear-gradient(110deg, transparent 35%, rgba(255, 255, 255, .28) 50%, transparent 65%); background-size: 260% 100%; background-position: 130% 0; background-repeat: no-repeat; }
+.fx .btn--main:hover, .fx .bar-dl:hover, .fx .ask button:hover { background-position: -30% 0; }
+.fx .plan-flag { position: relative; overflow: hidden; }
+.fx .plan-flag::after { content: ''; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 35%, rgba(255, 255, 255, .7) 50%, transparent 65%); transform: translateX(-120%); animation: fxShine 3.6s ease-in-out infinite; }
+@keyframes fxShine { 0%, 60% { transform: translateX(-120%); } 100% { transform: translateX(120%); } }
+.fx .plan:active, .fx .feats > div:active { transform: scale(.985); }
+
+/* with a mouse: cards tilt toward the pointer with a soft light under it */
+.fx-fine .plan, .fx-fine .feats > div, .fx-fine .panel .win { will-change: transform; }
+.fx-fine .tilting { background-image: radial-gradient(420px circle at var(--mx, 50%) var(--my, 50%), var(--glow, rgba(31, 95, 79, .12)), transparent 45%);
+  box-shadow: 0 22px 48px -20px rgba(15, 58, 48, .35); border-color: var(--leaf); transition: transform .08s linear, box-shadow .25s ease, border-color .25s ease; }
+.fx-fine .panel .win.tilting { background-image: none; border-color: var(--gold); }
+
+/* Labi: the chat button breathes now and then so visitors notice it */
+.fx .labi-fig::after { content: ''; position: absolute; left: 6px; right: 6px; bottom: 0; height: 50px; border-radius: 50%; pointer-events: none; animation: fxPulse 3.2s ease-out infinite; }
+@keyframes fxPulse { 0% { box-shadow: 0 0 0 0 rgba(34, 160, 107, .4); } 70%, 100% { box-shadow: 0 0 0 16px rgba(34, 160, 107, 0); } }
+
+@media (prefers-reduced-motion: reduce) {
+  .fx *, .fx *::before, .fx *::after { animation: none !important; transition: none !important; }
+  .fx .rv, .fx .words .w { opacity: 1 !important; translate: none !important; }
+}
+
+:root { --cur: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2232%22%20height%3D%2232%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cpath%20d%3D%22M11.74%209.26%20L29.74%2027.26%20Q30.41%2030.41%2027.26%2029.74%20L9.26%2011.74%20Q8.59%208.59%2011.74%209.26%20Z%22%20fill%3D%22%2317201c%22%20stroke%3D%22%2317201c%22%20stroke-width%3D%222.2%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M11.74%209.26%20L29.74%2027.26%20Q30.41%2030.41%2027.26%2029.74%20L9.26%2011.74%20Q8.59%208.59%2011.74%209.26%20Z%22%20fill%3D%22%231f5f4f%22%20stroke%3D%22%23fff%22%20stroke-width%3D%22.9%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M11.74%209.26%20L14.84%2012.36%20Q15.51%2015.51%2012.36%2014.84%20L9.26%2011.74%20Q8.59%208.59%2011.74%209.26%20Z%22%20fill%3D%22%23fff%22%2F%3E%3Cpath%20d%3D%22M2.47%202.47%20L6.57%204.28%20L9.91%201.3%20L9.45%205.75%20L13.32%208%20L8.94%208.94%20L8%2013.32%20L5.75%209.45%20L1.3%209.91%20L4.28%206.57%20Z%22%20fill%3D%22none%22%20stroke%3D%22%2317201c%22%20stroke-width%3D%222.4%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M2.47%202.47%20L6.57%204.28%20L9.91%201.3%20L9.45%205.75%20L13.32%208%20L8.94%208.94%20L8%2013.32%20L5.75%209.45%20L1.3%209.91%20L4.28%206.57%20Z%22%20fill%3D%22%23e3a21a%22%20stroke%3D%22%23fff%22%20stroke-width%3D%22.9%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E"); --cur-pt: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2232%22%20height%3D%2232%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cpath%20d%3D%22M11.74%209.26%20L29.74%2027.26%20Q30.41%2030.41%2027.26%2029.74%20L9.26%2011.74%20Q8.59%208.59%2011.74%209.26%20Z%22%20fill%3D%22%2317201c%22%20stroke%3D%22%2317201c%22%20stroke-width%3D%222.2%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M11.74%209.26%20L29.74%2027.26%20Q30.41%2030.41%2027.26%2029.74%20L9.26%2011.74%20Q8.59%208.59%2011.74%209.26%20Z%22%20fill%3D%22%231f5f4f%22%20stroke%3D%22%23fff%22%20stroke-width%3D%22.9%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M11.74%209.26%20L14.84%2012.36%20Q15.51%2015.51%2012.36%2014.84%20L9.26%2011.74%20Q8.59%208.59%2011.74%209.26%20Z%22%20fill%3D%22%23fff%22%2F%3E%3Cpath%20d%3D%22M2.05%202.05%20L6.53%204.04%20L10.18%200.76%20L9.67%205.64%20L13.91%208.1%20L9.12%209.12%20L8.1%2013.91%20L5.64%209.67%20L0.76%2010.18%20L4.04%206.53%20Z%22%20fill%3D%22none%22%20stroke%3D%22%2317201c%22%20stroke-width%3D%222.4%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M2.05%202.05%20L6.53%204.04%20L10.18%200.76%20L9.67%205.64%20L13.91%208.1%20L9.12%209.12%20L8.1%2013.91%20L5.64%209.67%20L0.76%2010.18%20L4.04%206.53%20Z%22%20fill%3D%22%23e3a21a%22%20stroke%3D%22%23fff%22%20stroke-width%3D%22.9%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M19%201.4%20Q19.79%204.21%2022.6%205%20Q19.79%205.79%2019%208.6%20Q18.21%205.79%2015.4%205%20Q18.21%204.21%2019%201.4%20Z%22%20fill%3D%22%23e3a21a%22%20stroke%3D%22%2317201c%22%20stroke-width%3D%22.7%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M5%2015.4%20Q5.79%2018.21%208.6%2019%20Q5.79%2019.79%205%2022.6%20Q4.21%2019.79%201.4%2019%20Q4.21%2018.21%205%2015.4%20Z%22%20fill%3D%22%23e3a21a%22%20stroke%3D%22%2317201c%22%20stroke-width%3D%22.7%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%2215.5%22%20cy%3D%229.5%22%20r%3D%221.1%22%20fill%3D%22%23fff%22%2F%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2216%22%20r%3D%22.9%22%20fill%3D%22%23e3a21a%22%2F%3E%3C%2Fsvg%3E"); }
+html[data-theme="night"] { --cur: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2232%22%20height%3D%2232%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cpath%20d%3D%22M11.74%209.26%20L29.74%2027.26%20Q30.41%2030.41%2027.26%2029.74%20L9.26%2011.74%20Q8.59%208.59%2011.74%209.26%20Z%22%20fill%3D%22%2317201c%22%20stroke%3D%22%2317201c%22%20stroke-width%3D%222.2%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M11.74%209.26%20L29.74%2027.26%20Q30.41%2030.41%2027.26%2029.74%20L9.26%2011.74%20Q8.59%208.59%2011.74%209.26%20Z%22%20fill%3D%22%232f9a78%22%20stroke%3D%22%23fff%22%20stroke-width%3D%22.9%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M11.74%209.26%20L14.84%2012.36%20Q15.51%2015.51%2012.36%2014.84%20L9.26%2011.74%20Q8.59%208.59%2011.74%209.26%20Z%22%20fill%3D%22%23fff%22%2F%3E%3Cpath%20d%3D%22M2.47%202.47%20L6.57%204.28%20L9.91%201.3%20L9.45%205.75%20L13.32%208%20L8.94%208.94%20L8%2013.32%20L5.75%209.45%20L1.3%209.91%20L4.28%206.57%20Z%22%20fill%3D%22none%22%20stroke%3D%22%2317201c%22%20stroke-width%3D%222.4%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M2.47%202.47%20L6.57%204.28%20L9.91%201.3%20L9.45%205.75%20L13.32%208%20L8.94%208.94%20L8%2013.32%20L5.75%209.45%20L1.3%209.91%20L4.28%206.57%20Z%22%20fill%3D%22%23fcd34d%22%20stroke%3D%22%23fff%22%20stroke-width%3D%22.9%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E"); --cur-pt: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2232%22%20height%3D%2232%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cpath%20d%3D%22M11.74%209.26%20L29.74%2027.26%20Q30.41%2030.41%2027.26%2029.74%20L9.26%2011.74%20Q8.59%208.59%2011.74%209.26%20Z%22%20fill%3D%22%2317201c%22%20stroke%3D%22%2317201c%22%20stroke-width%3D%222.2%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M11.74%209.26%20L29.74%2027.26%20Q30.41%2030.41%2027.26%2029.74%20L9.26%2011.74%20Q8.59%208.59%2011.74%209.26%20Z%22%20fill%3D%22%232f9a78%22%20stroke%3D%22%23fff%22%20stroke-width%3D%22.9%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M11.74%209.26%20L14.84%2012.36%20Q15.51%2015.51%2012.36%2014.84%20L9.26%2011.74%20Q8.59%208.59%2011.74%209.26%20Z%22%20fill%3D%22%23fff%22%2F%3E%3Cpath%20d%3D%22M2.05%202.05%20L6.53%204.04%20L10.18%200.76%20L9.67%205.64%20L13.91%208.1%20L9.12%209.12%20L8.1%2013.91%20L5.64%209.67%20L0.76%2010.18%20L4.04%206.53%20Z%22%20fill%3D%22none%22%20stroke%3D%22%2317201c%22%20stroke-width%3D%222.4%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M2.05%202.05%20L6.53%204.04%20L10.18%200.76%20L9.67%205.64%20L13.91%208.1%20L9.12%209.12%20L8.1%2013.91%20L5.64%209.67%20L0.76%2010.18%20L4.04%206.53%20Z%22%20fill%3D%22%23fcd34d%22%20stroke%3D%22%23fff%22%20stroke-width%3D%22.9%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M19%201.4%20Q19.79%204.21%2022.6%205%20Q19.79%205.79%2019%208.6%20Q18.21%205.79%2015.4%205%20Q18.21%204.21%2019%201.4%20Z%22%20fill%3D%22%23fcd34d%22%20stroke%3D%22%2317201c%22%20stroke-width%3D%22.7%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M5%2015.4%20Q5.79%2018.21%208.6%2019%20Q5.79%2019.79%205%2022.6%20Q4.21%2019.79%201.4%2019%20Q4.21%2018.21%205%2015.4%20Z%22%20fill%3D%22%23fcd34d%22%20stroke%3D%22%2317201c%22%20stroke-width%3D%22.7%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%2215.5%22%20cy%3D%229.5%22%20r%3D%221.1%22%20fill%3D%22%23fff%22%2F%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2216%22%20r%3D%22.9%22%20fill%3D%22%23fcd34d%22%2F%3E%3C%2Fsvg%3E"); }
+html[data-theme="ocean"] { --cur: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2232%22%20height%3D%2232%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cpath%20d%3D%22M11.74%209.26%20L29.74%2027.26%20Q30.41%2030.41%2027.26%2029.74%20L9.26%2011.74%20Q8.59%208.59%2011.74%209.26%20Z%22%20fill%3D%22%2317201c%22%20stroke%3D%22%2317201c%22%20stroke-width%3D%222.2%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M11.74%209.26%20L29.74%2027.26%20Q30.41%2030.41%2027.26%2029.74%20L9.26%2011.74%20Q8.59%208.59%2011.74%209.26%20Z%22%20fill%3D%22%231f4f8f%22%20stroke%3D%22%23fff%22%20stroke-width%3D%22.9%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M11.74%209.26%20L14.84%2012.36%20Q15.51%2015.51%2012.36%2014.84%20L9.26%2011.74%20Q8.59%208.59%2011.74%209.26%20Z%22%20fill%3D%22%23fff%22%2F%3E%3Cpath%20d%3D%22M2.47%202.47%20L6.57%204.28%20L9.91%201.3%20L9.45%205.75%20L13.32%208%20L8.94%208.94%20L8%2013.32%20L5.75%209.45%20L1.3%209.91%20L4.28%206.57%20Z%22%20fill%3D%22none%22%20stroke%3D%22%2317201c%22%20stroke-width%3D%222.4%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M2.47%202.47%20L6.57%204.28%20L9.91%201.3%20L9.45%205.75%20L13.32%208%20L8.94%208.94%20L8%2013.32%20L5.75%209.45%20L1.3%209.91%20L4.28%206.57%20Z%22%20fill%3D%22%23fbbf24%22%20stroke%3D%22%23fff%22%20stroke-width%3D%22.9%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E"); --cur-pt: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2232%22%20height%3D%2232%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cpath%20d%3D%22M11.74%209.26%20L29.74%2027.26%20Q30.41%2030.41%2027.26%2029.74%20L9.26%2011.74%20Q8.59%208.59%2011.74%209.26%20Z%22%20fill%3D%22%2317201c%22%20stroke%3D%22%2317201c%22%20stroke-width%3D%222.2%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M11.74%209.26%20L29.74%2027.26%20Q30.41%2030.41%2027.26%2029.74%20L9.26%2011.74%20Q8.59%208.59%2011.74%209.26%20Z%22%20fill%3D%22%231f4f8f%22%20stroke%3D%22%23fff%22%20stroke-width%3D%22.9%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M11.74%209.26%20L14.84%2012.36%20Q15.51%2015.51%2012.36%2014.84%20L9.26%2011.74%20Q8.59%208.59%2011.74%209.26%20Z%22%20fill%3D%22%23fff%22%2F%3E%3Cpath%20d%3D%22M2.05%202.05%20L6.53%204.04%20L10.18%200.76%20L9.67%205.64%20L13.91%208.1%20L9.12%209.12%20L8.1%2013.91%20L5.64%209.67%20L0.76%2010.18%20L4.04%206.53%20Z%22%20fill%3D%22none%22%20stroke%3D%22%2317201c%22%20stroke-width%3D%222.4%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M2.05%202.05%20L6.53%204.04%20L10.18%200.76%20L9.67%205.64%20L13.91%208.1%20L9.12%209.12%20L8.1%2013.91%20L5.64%209.67%20L0.76%2010.18%20L4.04%206.53%20Z%22%20fill%3D%22%23fbbf24%22%20stroke%3D%22%23fff%22%20stroke-width%3D%22.9%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M19%201.4%20Q19.79%204.21%2022.6%205%20Q19.79%205.79%2019%208.6%20Q18.21%205.79%2015.4%205%20Q18.21%204.21%2019%201.4%20Z%22%20fill%3D%22%23fbbf24%22%20stroke%3D%22%2317201c%22%20stroke-width%3D%22.7%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M5%2015.4%20Q5.79%2018.21%208.6%2019%20Q5.79%2019.79%205%2022.6%20Q4.21%2019.79%201.4%2019%20Q4.21%2018.21%205%2015.4%20Z%22%20fill%3D%22%23fbbf24%22%20stroke%3D%22%2317201c%22%20stroke-width%3D%22.7%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%2215.5%22%20cy%3D%229.5%22%20r%3D%221.1%22%20fill%3D%22%23fff%22%2F%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2216%22%20r%3D%22.9%22%20fill%3D%22%23fbbf24%22%2F%3E%3C%2Fsvg%3E"); }
+html[data-theme="saffron"] { --cur: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2232%22%20height%3D%2232%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cpath%20d%3D%22M11.74%209.26%20L29.74%2027.26%20Q30.41%2030.41%2027.26%2029.74%20L9.26%2011.74%20Q8.59%208.59%2011.74%209.26%20Z%22%20fill%3D%22%2317201c%22%20stroke%3D%22%2317201c%22%20stroke-width%3D%222.2%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M11.74%209.26%20L29.74%2027.26%20Q30.41%2030.41%2027.26%2029.74%20L9.26%2011.74%20Q8.59%208.59%2011.74%209.26%20Z%22%20fill%3D%22%23c2410c%22%20stroke%3D%22%23fff%22%20stroke-width%3D%22.9%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M11.74%209.26%20L14.84%2012.36%20Q15.51%2015.51%2012.36%2014.84%20L9.26%2011.74%20Q8.59%208.59%2011.74%209.26%20Z%22%20fill%3D%22%23fff%22%2F%3E%3Cpath%20d%3D%22M2.47%202.47%20L6.57%204.28%20L9.91%201.3%20L9.45%205.75%20L13.32%208%20L8.94%208.94%20L8%2013.32%20L5.75%209.45%20L1.3%209.91%20L4.28%206.57%20Z%22%20fill%3D%22none%22%20stroke%3D%22%2317201c%22%20stroke-width%3D%222.4%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M2.47%202.47%20L6.57%204.28%20L9.91%201.3%20L9.45%205.75%20L13.32%208%20L8.94%208.94%20L8%2013.32%20L5.75%209.45%20L1.3%209.91%20L4.28%206.57%20Z%22%20fill%3D%22%23fde047%22%20stroke%3D%22%23fff%22%20stroke-width%3D%22.9%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E"); --cur-pt: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2232%22%20height%3D%2232%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cpath%20d%3D%22M11.74%209.26%20L29.74%2027.26%20Q30.41%2030.41%2027.26%2029.74%20L9.26%2011.74%20Q8.59%208.59%2011.74%209.26%20Z%22%20fill%3D%22%2317201c%22%20stroke%3D%22%2317201c%22%20stroke-width%3D%222.2%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M11.74%209.26%20L29.74%2027.26%20Q30.41%2030.41%2027.26%2029.74%20L9.26%2011.74%20Q8.59%208.59%2011.74%209.26%20Z%22%20fill%3D%22%23c2410c%22%20stroke%3D%22%23fff%22%20stroke-width%3D%22.9%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M11.74%209.26%20L14.84%2012.36%20Q15.51%2015.51%2012.36%2014.84%20L9.26%2011.74%20Q8.59%208.59%2011.74%209.26%20Z%22%20fill%3D%22%23fff%22%2F%3E%3Cpath%20d%3D%22M2.05%202.05%20L6.53%204.04%20L10.18%200.76%20L9.67%205.64%20L13.91%208.1%20L9.12%209.12%20L8.1%2013.91%20L5.64%209.67%20L0.76%2010.18%20L4.04%206.53%20Z%22%20fill%3D%22none%22%20stroke%3D%22%2317201c%22%20stroke-width%3D%222.4%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M2.05%202.05%20L6.53%204.04%20L10.18%200.76%20L9.67%205.64%20L13.91%208.1%20L9.12%209.12%20L8.1%2013.91%20L5.64%209.67%20L0.76%2010.18%20L4.04%206.53%20Z%22%20fill%3D%22%23fde047%22%20stroke%3D%22%23fff%22%20stroke-width%3D%22.9%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M19%201.4%20Q19.79%204.21%2022.6%205%20Q19.79%205.79%2019%208.6%20Q18.21%205.79%2015.4%205%20Q18.21%204.21%2019%201.4%20Z%22%20fill%3D%22%23fde047%22%20stroke%3D%22%2317201c%22%20stroke-width%3D%22.7%22%20stroke-linejoin%3D%22round%22%2F%3E%3Cpath%20d%3D%22M5%2015.4%20Q5.79%2018.21%208.6%2019%20Q5.79%2019.79%205%2022.6%20Q4.21%2019.79%201.4%2019%20Q4.21%2018.21%205%2015.4%20Z%22%20fill%3D%22%23fde047%22%20stroke%3D%22%2317201c%22%20stroke-width%3D%22.7%22%20stroke-linejoin%3D%22round%22%2F%3E%3Ccircle%20cx%3D%2215.5%22%20cy%3D%229.5%22%20r%3D%221.1%22%20fill%3D%22%23fff%22%2F%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2216%22%20r%3D%22.9%22%20fill%3D%22%23fde047%22%2F%3E%3C%2Fsvg%3E"); }
+@media (hover: hover) and (pointer: fine) {
+  html { cursor: var(--cur) 3 3, auto; }
+  a, button, summary, select, label, [role="tab"], .btn, .zoom, input[type="checkbox"], input[type="radio"], input[type="submit"] { cursor: var(--cur-pt) 3 3, pointer !important; }
+  input:not([type="checkbox"]):not([type="radio"]):not([type="submit"]), textarea, [contenteditable="true"] { cursor: text !important; }
+  button:disabled { cursor: var(--cur) 3 3, not-allowed !important; }
+}
+.fx-spark { position: fixed; pointer-events: none; z-index: 9999; background: var(--c, var(--gold)); clip-path: polygon(50% 0, 61% 39%, 100% 50%, 61% 61%, 50% 100%, 39% 61%, 0 50%, 39% 39%);
+  animation: fxSpark .8s cubic-bezier(.2, .7, .3, 1) forwards; will-change: transform, opacity; }
+@keyframes fxSpark { 0% { opacity: 1; transform: translate(0, 0) scale(.4) rotate(0deg); } 35% { opacity: 1; transform: translate(calc(var(--dx) * .4), calc(var(--dy) * .3)) scale(1) rotate(70deg); } 100% { opacity: 0; transform: translate(var(--dx), var(--dy)) scale(.2) rotate(170deg); } }
+@media (prefers-reduced-motion: reduce) { .fx-spark { display: none; } }
+
 @media (max-width: 1020px) {
   .links a { padding: 6px 8px; font-size: 15.5px; }
 }
@@ -296,7 +448,7 @@ footer nav a { color: var(--mute); }
   .bar-dl { display: none; }
   .links { display: none; position: absolute; left: 0; right: 0; top: var(--bar); flex-direction: column; gap: 0; background: var(--paper); border-bottom: 1px solid var(--line); box-shadow: 0 18px 30px -20px rgba(15, 58, 48, .5); padding: 8px 16px 14px; }
   .bar.open .links { display: flex; }
-  .links a { font-size: 18px; padding: 12px 8px; border-bottom: 1px solid #edf2f0; border-radius: 0; }
+  .links a { font-size: 18px; padding: 12px 8px; border-bottom: 1px solid var(--row, #edf2f0); border-radius: 0; }
   .links a[aria-current="true"] { box-shadow: inset 3px 0 0 var(--gold); padding-left: 14px; }
   .hero, .hero--solo { grid-template-columns: 1fr; gap: 48px; padding: 24px 0 72px; }
   .stage { padding: 0 0 40px 0; }
@@ -334,6 +486,7 @@ footer nav a { color: var(--mute); }
   <div class="wrap">
     <a class="mark" href="#top"><svg aria-hidden="true" viewBox="0 0 256 256"><defs><linearGradient id="lbf-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f8a6f"/><stop offset="1" stop-color="#17493c"/></linearGradient><linearGradient id="lbf-coin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fcd34d"/><stop offset="1" stop-color="#f59e0b"/></linearGradient></defs><rect x="8" y="8" width="240" height="240" rx="56" fill="url(#lbf-bg)"/><path d="M70 46 h104 a8 8 0 0 1 8 8 v150 l-14 -10 -14 10 -14 -10 -14 10 -14 -10 -14 10 -14 -10 -14 10 v-150 a8 8 0 0 1 8 -8 z" fill="#ffffff"/><path d="M90 66 V98 H111 M120 98 L132 66 L144 98 M124.5 87.5 H139.5" stroke="#1f5f4f" stroke-width="8.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/><rect x="88" y="114" width="62" height="9" rx="4.5" fill="#9cc7b9"/><rect x="88" y="133" width="50" height="9" rx="4.5" fill="#9cc7b9"/><rect x="88" y="152" width="40" height="9" rx="4.5" fill="#9cc7b9"/><circle cx="182" cy="178" r="40" fill="#17493c"/><circle cx="182" cy="178" r="33" fill="url(#lbf-coin)"/><path d="M166 160 h32 M166 171 h32 M172 160 c18 0 18 22 0 22 h-6 l26 22" stroke="#7c4a03" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>LaBio</a>
     <button type="button" class="lang-btn" id="lang-btn" lang="ta" aria-label="தமிழில் பார்க்க / View in English">தமிழ்</button>
+    <div class="theme-wrap"><button type="button" class="theme-btn" id="theme-btn" aria-haspopup="true" aria-expanded="false" aria-controls="theme-pop" aria-label="Change colours" title="Change colours"><span class="sw" aria-hidden="true"></span></button><div class="theme-pop" id="theme-pop" hidden><p><span data-ta="வண்ண theme">Colour theme</span></p><button type="button" data-theme-id="leaf" aria-pressed="false"><i aria-hidden="true" style="background:conic-gradient(#1f5f4f 0 40%, #e3a21a 0 70%, #f3f6f4 0)"></i><span><span data-ta="இலை (LaBio)">Leaf (LaBio)</span></span></button><button type="button" data-theme-id="night" aria-pressed="false"><i aria-hidden="true" style="background:conic-gradient(#0d1a16 0 40%, #2f9a78 0 70%, #f3c552 0)"></i><span><span data-ta="இரவு (dark)">Night (dark)</span></span></button><button type="button" data-theme-id="ocean" aria-pressed="false"><i aria-hidden="true" style="background:conic-gradient(#1f4f8f 0 40%, #e3a21a 0 70%, #f2f5f9 0)"></i><span><span data-ta="கடல்">Ocean</span></span></button><button type="button" data-theme-id="saffron" aria-pressed="false"><i aria-hidden="true" style="background:conic-gradient(#9a3412 0 40%, #e3a21a 0 70%, #faf6f1 0)"></i><span><span data-ta="காவி">Saffron</span></span></button></div></div>
     <button type="button" class="menu-btn" aria-expanded="false" aria-controls="links"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg><span data-ta="மெனு">Menu</span></button>
     <nav class="links" id="links" aria-label="Main"><a href="#screens"><span data-ta="திரைகள்">Screens</span></a><a href="#features"><span data-ta="வசதிகள்">Features</span></a><a href="#start"><span data-ta="தொடங்குவது">Getting started</span></a><a href="#pricing"><span data-ta="விலை">Pricing</span></a><a href="#questions"><span data-ta="கேள்விகள்">Questions</span></a><a href="#ask"><span data-ta="தொடர்பு">Contact</span></a></nav>
     <a class="bar-dl" href="#download"><span data-offer><span data-ta="1 மாதம் இலவசம் பெறுக">Get 1 month free</span></span><span data-offer-after hidden><span data-ta="பதிவிறக்கம்">Download</span></span></a>
@@ -349,8 +502,8 @@ footer nav a { color: var(--mute); }
         <h1><span data-ta="கடைக்கான பில், GST, இருப்பு — எல்லாம் ஒரே இடத்தில்.&lt;span lang=&quot;en&quot;&gt;Billing that keeps up with your counter.&lt;/span&gt;">Billing that keeps up with your counter.<span lang="ta">கடைக்கான பில், GST, இருப்பு — எல்லாம் ஒரே இடத்தில்.</span></span></h1>
         <p class="lede">Bill in seconds, file GST without stress, and know your stock every evening — in Tamil or English, even when the internet is down.</p>
         <div class="dl" id="download">
-          <a class="btn btn--main" id="dl-win10" href="https://github.com/laneutraa/labio-releases/releases/download/v0.17.33/LaBio-Setup-0.17.33-x64.exe"><span data-ta="Windows 10 / 11-க்குப் பதிவிறக்க">Download for Windows 10 / 11</span><small><span data-ta="பதிப்பு">Version</span> <span id="dl-ver">0.17.33</span>, <span data-ta="30 நாள் இலவச trial">30-day free trial</span></small></a>
-          <a class="btn btn--alt" id="dl-win7" href="https://github.com/laneutraa/labio-releases/releases/download/v0.17.33/LaBio-Setup-0.17.33-Windows7-32bit.exe">Windows 7<small><span data-ta="பழைய கணினிகள்">older computers</span></small></a>
+          <a class="btn btn--main" id="dl-win10" href="https://github.com/laneutraa/labio-releases/releases/download/v0.17.39/LaBio-Setup-0.17.39-x64.exe"><span data-ta="Windows 10 / 11-க்குப் பதிவிறக்க">Download for Windows 10 / 11</span><small><span data-ta="பதிப்பு">Version</span> <span id="dl-ver">0.17.39</span>, <span data-ta="30 நாள் இலவச trial">30-day free trial</span></small></a>
+          <a class="btn btn--alt" id="dl-win7" href="https://github.com/laneutraa/labio-releases/releases/download/v0.17.39/LaBio-Setup-0.17.39-Windows7-32bit.exe">Windows 7<small><span data-ta="பழைய கணினிகள்">older computers</span></small></a>
           <p class="dl-note" data-offer><span data-ta="&lt;b&gt;இப்போதே பதிவிறக்கி நிறுவி, உங்கள் 1 மாதம் இலவசத்தைப் பெறுங்கள்:&lt;/b&gt; முதல் திரையில் உங்கள் e-mail கொடுத்துத் தொடங்குங்கள். Card அல்லது பணம் தேவையில்லை; ஒரு கணினிக்கு ஒரு இலவச trial."><b>Download and install it now to claim your 1 month free:</b> start it on the first screen with your e-mail. No card or payment needed; one free trial per computer.</span></p>
           <p class="dl-note" data-offer-after hidden><span data-ta="30 நாள் இலவச trial-ஐ முதல் திரையில் உங்கள் e-mail கொடுத்துத் தொடங்குங்கள். Card அல்லது பணம் தேவையில்லை.">Start the 30-day free trial on the first screen with your e-mail. No card or payment needed.</span></p>
         </div>
@@ -527,9 +680,9 @@ footer nav a { color: var(--mute); }
 <g class="lb-arm-l"><path d="M18 58 C8 62, 6 72, 10 78" fill="none" stroke="#166534" stroke-width="6" stroke-linecap="round"/><circle cx="10" cy="79" r="5" fill="#fde68a"/></g>
 <g class="lb-arm-r"><path d="M82 58 C92 62, 94 72, 90 78" fill="none" stroke="#166534" stroke-width="6" stroke-linecap="round"/><circle cx="90" cy="79" r="5" fill="#fde68a"/></g>
 <path d="M20 32 H80 L84 94 Q84 100 78 100 H22 Q16 100 16 94 Z" fill="#22a06b"/><path d="M20 32 H80 L81 44 H19 Z" fill="#1b8a5a"/><path d="M24 48 Q22 80 26 94" stroke="#fff" stroke-opacity=".18" stroke-width="5" fill="none" stroke-linecap="round"/>
-<g class="lb-eye"><ellipse cx="38" cy="62" rx="7.5" ry="9" fill="#fff"/><circle cx="39.5" cy="63.5" r="4.2" fill="#1c1917"/><circle cx="41" cy="61.5" r="1.4" fill="#fff"/></g>
-<g class="lb-eye"><ellipse cx="62" cy="62" rx="7.5" ry="9" fill="#fff"/><circle cx="63.5" cy="63.5" r="4.2" fill="#1c1917"/><circle cx="65" cy="61.5" r="1.4" fill="#fff"/></g>
-<ellipse cx="28" cy="76" rx="5" ry="3" fill="#f9a8d4" opacity=".55"/><ellipse cx="72" cy="76" rx="5" ry="3" fill="#f9a8d4" opacity=".55"/><path d="M43 78 Q50 85 57 78" fill="none" stroke="#1c1917" stroke-width="2.6" stroke-linecap="round"/></g></svg></span><span class="labi-say" data-t="open">Ask Labi</span></button>
+<g class="lb-eye lb-eye-l"><ellipse cx="38" cy="62" rx="7.5" ry="9" fill="#fff"/><g class="lb-pupil"><circle cx="39.5" cy="63.5" r="4.2" fill="#1c1917"/><circle cx="41" cy="61.5" r="1.4" fill="#fff"/></g></g>
+<g class="lb-eye lb-eye-r"><ellipse cx="62" cy="62" rx="7.5" ry="9" fill="#fff"/><g class="lb-pupil"><circle cx="63.5" cy="63.5" r="4.2" fill="#1c1917"/><circle cx="65" cy="61.5" r="1.4" fill="#fff"/></g></g>
+<ellipse cx="28" cy="76" rx="5" ry="3" fill="#f9a8d4" opacity=".55"/><ellipse cx="72" cy="76" rx="5" ry="3" fill="#f9a8d4" opacity=".55"/><path class="lb-mouth" d="M43 78 Q50 85 57 78" fill="none" stroke="#1c1917" stroke-width="2.6" stroke-linecap="round"/><path class="lb-mouth-big" d="M41 77 Q50 90 59 77 Z" fill="#7f1d1d" stroke="#1c1917" stroke-width="2.2" stroke-linejoin="round"/><ellipse class="lb-mouth-o" cx="50" cy="81" rx="4" ry="5" fill="#7f1d1d" stroke="#1c1917" stroke-width="2.2"/></g></svg></span><span class="labi-say" data-t="open">Ask Labi</span></button>
 <section class="chat" id="chat" role="dialog" aria-label="Labi, the LaBio helper" hidden>
   <div class="chat-head"><svg class="labi-svg" viewBox="0 0 100 105" aria-hidden="true">
 <g class="lb-body"><line x1="50" y1="22" x2="50" y2="8" stroke="#14532d" stroke-width="3" stroke-linecap="round"/><circle class="lb-light" cx="50" cy="7" r="6" fill="#10b981"/><circle cx="48" cy="5" r="2" fill="#fff" opacity=".7"/>
@@ -537,9 +690,9 @@ footer nav a { color: var(--mute); }
 <g class="lb-arm-l"><path d="M18 58 C8 62, 6 72, 10 78" fill="none" stroke="#166534" stroke-width="6" stroke-linecap="round"/><circle cx="10" cy="79" r="5" fill="#fde68a"/></g>
 <g class="lb-arm-r"><path d="M82 58 C92 62, 94 72, 90 78" fill="none" stroke="#166534" stroke-width="6" stroke-linecap="round"/><circle cx="90" cy="79" r="5" fill="#fde68a"/></g>
 <path d="M20 32 H80 L84 94 Q84 100 78 100 H22 Q16 100 16 94 Z" fill="#22a06b"/><path d="M20 32 H80 L81 44 H19 Z" fill="#1b8a5a"/><path d="M24 48 Q22 80 26 94" stroke="#fff" stroke-opacity=".18" stroke-width="5" fill="none" stroke-linecap="round"/>
-<g class="lb-eye"><ellipse cx="38" cy="62" rx="7.5" ry="9" fill="#fff"/><circle cx="39.5" cy="63.5" r="4.2" fill="#1c1917"/><circle cx="41" cy="61.5" r="1.4" fill="#fff"/></g>
-<g class="lb-eye"><ellipse cx="62" cy="62" rx="7.5" ry="9" fill="#fff"/><circle cx="63.5" cy="63.5" r="4.2" fill="#1c1917"/><circle cx="65" cy="61.5" r="1.4" fill="#fff"/></g>
-<ellipse cx="28" cy="76" rx="5" ry="3" fill="#f9a8d4" opacity=".55"/><ellipse cx="72" cy="76" rx="5" ry="3" fill="#f9a8d4" opacity=".55"/><path d="M43 78 Q50 85 57 78" fill="none" stroke="#1c1917" stroke-width="2.6" stroke-linecap="round"/></g></svg><div><b data-t="title">Labi, the LaBio helper</b><span data-t="sub">Answers in English, தமிழ் or Tanglish</span></div>
+<g class="lb-eye lb-eye-l"><ellipse cx="38" cy="62" rx="7.5" ry="9" fill="#fff"/><g class="lb-pupil"><circle cx="39.5" cy="63.5" r="4.2" fill="#1c1917"/><circle cx="41" cy="61.5" r="1.4" fill="#fff"/></g></g>
+<g class="lb-eye lb-eye-r"><ellipse cx="62" cy="62" rx="7.5" ry="9" fill="#fff"/><g class="lb-pupil"><circle cx="63.5" cy="63.5" r="4.2" fill="#1c1917"/><circle cx="65" cy="61.5" r="1.4" fill="#fff"/></g></g>
+<ellipse cx="28" cy="76" rx="5" ry="3" fill="#f9a8d4" opacity=".55"/><ellipse cx="72" cy="76" rx="5" ry="3" fill="#f9a8d4" opacity=".55"/><path class="lb-mouth" d="M43 78 Q50 85 57 78" fill="none" stroke="#1c1917" stroke-width="2.6" stroke-linecap="round"/><path class="lb-mouth-big" d="M41 77 Q50 90 59 77 Z" fill="#7f1d1d" stroke="#1c1917" stroke-width="2.2" stroke-linejoin="round"/><ellipse class="lb-mouth-o" cx="50" cy="81" rx="4" ry="5" fill="#7f1d1d" stroke="#1c1917" stroke-width="2.2"/></g></svg><div><b data-t="title">Labi, the LaBio helper</b><span data-t="sub">Answers in English, தமிழ் or Tanglish</span></div>
     <button type="button" class="chat-lang" lang="ta" title="Answer in Tamil / English">தமிழ்</button>
     <button type="button" class="chat-say" aria-pressed="false" title="Read answers aloud" aria-label="Read answers aloud" hidden><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9v6h4l5 4V5L8 9z"/><path d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg></button>
     <button type="button" class="chat-clear" title="Clear this chat (it is kept only on this device)" aria-label="Clear this chat (it is kept only on this device)"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg></button>
@@ -572,6 +725,27 @@ var L = function (en, ta) { return document.documentElement.lang === 'ta' ? ta :
   if (!want) { try { want = localStorage.getItem(KEY); } catch (x) { want = null; } }
   if (want === 'ta') apply('ta');
   btn.addEventListener('click', function () { apply(document.documentElement.lang === 'ta' ? 'en' : 'ta'); });
+})();
+// the colour picker: the choice is kept in the visitor's own browser
+(function () {
+  var btn = document.getElementById('theme-btn'), pop = document.getElementById('theme-pop'); if (!btn) return;
+  var BAR = {"leaf":"#1f5f4f","night":"#0d1a16","ocean":"#1f4f8f","saffron":"#9a3412"}, root = document.documentElement;
+  var cur = function () { return root.getAttribute('data-theme') || 'leaf'; };
+  function mark() { pop.querySelectorAll('[data-theme-id]').forEach(function (b) { b.setAttribute('aria-pressed', String(b.dataset.themeId === cur())); }); }
+  function words() { var t = L('Change colours', 'நிறம் மாற்ற'); btn.setAttribute('aria-label', t); btn.title = t; }
+  function close() { pop.hidden = true; btn.setAttribute('aria-expanded', 'false'); }
+  btn.addEventListener('click', function () { var o = pop.hidden; pop.hidden = !o; btn.setAttribute('aria-expanded', String(o)); if (o) { mark(); var on = pop.querySelector('[aria-pressed="true"]'); if (on) on.focus(); } });
+  pop.addEventListener('click', function (e) {
+    var b = e.target.closest('[data-theme-id]'); if (!b) return;
+    var id = b.dataset.themeId;
+    if (id === 'leaf') root.removeAttribute('data-theme'); else root.setAttribute('data-theme', id);
+    try { localStorage.setItem('labio-site-theme', id); } catch (x) {}
+    var m = document.querySelector('meta[name="theme-color"]'); if (m && BAR[id]) m.setAttribute('content', BAR[id]);
+    mark(); close(); btn.focus();
+  });
+  document.addEventListener('click', function (e) { if (!pop.hidden && !e.target.closest('.theme-wrap')) close(); });
+  addEventListener('keydown', function (e) { if (e.key === 'Escape' && !pop.hidden) { close(); btn.focus(); } });
+  document.addEventListener('labio-lang', words); words(); mark();
 })();
 // "Claim it now" and the other links to the downloads: bring the Download button into view and make it pulse
 document.addEventListener('click', function (e) {
@@ -620,7 +794,7 @@ document.addEventListener('click', function (e) {
 (function () {
   var KB = {"words":{"58":"printer","80":"printer","price":"price","prices":"price","pricing":"price","cost":"price","costs":"price","rate":"price","rates":"price","rs":"price","rupees":"price","rupee":"price","fee":"price","fees":"price","charge":"price","charges":"price","amount":"price","plan":"price","plans":"price","package":"price","subscription":"price","monthly":"price","yearly":"price","annual":"price","vilai":"price","velai":"price","vela":"price","evlo":"price","evalo":"price","evvalo":"price","evvalavu":"price","evalavu":"price","kattanam":"price","kasu":"price","kaasu":"price","panam":"price","vilaiyenna":"price","விலை":"price","கட்டணம்":"price","எவ்வளவு":"price","பணம்":"price","காசு":"price","திட்டம்":"price","trial":"trial","free":"trial","try":"trial","test":"trial","testing":"trial","ilavasam":"trial","ilavasama":"trial","ilavachamaa":"trial","freeya":"trial","freeyaa":"trial","sothanai":"trial","இலவசம்":"trial","இலவச":"trial","சோதனை":"trial","demo":"demo","demonstration":"demo","presentation":"demo","visit":"demo","meeting":"demo","meet":"demo","show":"demo","kaattunga":"demo","kaatunga":"demo","டெமோ":"demo","offline":"offline","internet":"offline","net":"offline","online":"offline","wifi":"offline","connection":"offline","connectivity":"offline","இணையம்":"offline","இன்டர்நெட்":"offline","நெட்":"offline","windows":"windows","window":"windows","win7":"windows","win10":"windows","win11":"windows","computer":"windows","pc":"windows","laptop":"windows","desktop":"windows","system":"windows","os":"windows","requirement":"windows","requirements":"windows","ram":"windows","memory":"windows","old":"windows","kanini":"windows","computerla":"windows","கணினி":"windows","கம்ப்யூட்டர்":"windows","mobile":"mobile","android":"mobile","iphone":"mobile","ipad":"mobile","ios":"mobile","mac":"mobile","macos":"mobile","apple":"mobile","tablet":"mobile","app":"mobile","செல்போன்":"mobile","மொபைல்":"mobile","printer":"printer","printers":"printer","print":"printer","printing":"printer","thermal":"printer","receipt":"printer","mm":"printer","a4":"printer","a5":"printer","dot":"printer","matrix":"printer","achu":"printer","achadi":"printer","அச்சு":"printer","பிரிண்டர்":"printer","அச்சிட":"printer","gst":"gst","tax":"gst","taxes":"gst","gstr":"gst","gstr1":"gst","gstr3b":"gst","3b":"gst","hsn":"gst","tally":"gst","accountant":"gst","auditor":"gst","audit":"gst","filing":"gst","cgst":"gst","sgst":"gst","igst":"gst","vari":"gst","வரி":"gst","ஜிஎஸ்டி":"gst","tamil":"tamil","language":"tamil","languages":"tamil","english":"tamil","tanglish":"tamil","mozhi":"tamil","thamizh":"tamil","tamizh":"tamil","தமிழ்":"tamil","தமிழில்":"tamil","மொழி":"tamil","ஆங்கிலம்":"tamil","data":"data","backup":"data","backups":"data","safe":"data","safety":"data","security":"data","secure":"data","privacy":"data","private":"data","cloud":"data","drive":"data","usb":"data","lost":"data","theft":"data","பாதுகாப்பு":"data","தரவு":"data","பேக்கப்":"data","counter":"counters","counters":"counters","multiple":"counters","branch":"counters","branches":"counters","pcs":"counters","computers":"counters","network":"counters","lan":"counters","systems":"counters","machines":"counters","கவுண்டர்":"counters","கிளை":"counters","stock":"stock","stocks":"stock","inventory":"stock","iruppu":"stock","irupu":"stock","purchase":"stock","purchases":"stock","supplier":"stock","suppliers":"stock","expiry":"stock","batch":"stock","reorder":"stock","godown":"stock","இருப்பு":"stock","கொள்முதல்":"stock","bill":"billing","bills":"billing","billing":"billing","invoice":"billing","invoices":"billing","barcode":"billing","scan":"billing","scanner":"billing","fast":"billing","quick":"billing","பில்":"billing","பில்லிங்":"billing","credit":"credit","due":"credit","dues":"credit","kadan":"credit","udhaar":"credit","udhar":"credit","baaki":"credit","baki":"credit","nilluvai":"credit","niluvai":"credit","outstanding":"credit","ledger":"credit","cashbook":"credit","கடன்":"credit","நிலுவை":"credit","பாக்கி":"credit","offer":"offers","offers":"offers","discount":"offers","discounts":"offers","scheme":"offers","schemes":"offers","combo":"offers","festival":"offers","salugai":"offers","thallupadi":"offers","சலுகை":"offers","தள்ளுபடி":"offers","install":"install","installation":"install","installing":"install","download":"install","downloads":"install","setup":"install","installer":"install","start":"install","begin":"install","steps":"install","nirvu":"install","niruvu":"install","podanum":"install","போடணும்":"install","நிறுவு":"install","நிறுவ":"install","பதிவிறக்கம்":"install","support":"support","help":"support","problem":"support","problems":"support","issue":"support","issues":"support","service":"support","training":"support","udhavi":"support","uthavi":"support","உதவி":"support","பிரச்சனை":"support","pay":"payment","paying":"payment","payment":"payment","payments":"payment","upi":"payment","gpay":"payment","phonepe":"payment","paytm":"payment","razorpay":"payment","renew":"payment","renewal":"payment","card":"payment","katta":"payment","kattanum":"payment","கட்ட":"payment","செலுத்த":"payment","contact":"contact","contacts":"contact","conduct":"contact","contect":"contact","contat":"contact","email":"contact","emails":"contact","mail":"contact","mails":"contact","mailid":"contact","emailid":"contact","gmail":"contact","address":"contact","whom":"contact","write":"contact","send":"contact","talk":"contact","call":"contact","phone":"contact","number":"contact","reach":"contact","enquiry":"contact","enquire":"contact","inquiry":"contact","sales":"contact","person":"contact","human":"contact","thodarbu":"contact","thodarpu":"contact","pesanum":"contact","pesa":"contact","anuppa":"contact","anupa":"contact","anuppanum":"contact","anupanum":"contact","anuppurathu":"contact","ezhuthanum":"contact","mugavari":"contact","mukavari":"contact","தொடர்பு":"contact","பேச":"contact","மெயில்":"contact","இமெயில்":"contact","ஈமெயில்":"contact","மின்னஞ்சல்":"contact","முகவரி":"contact","அனுப்ப":"contact","எழுத":"contact","அழைக்க":"contact","edit":"edit","editing":"edit","correct":"edit","correction":"edit","mistake":"edit","wrong":"edit","modify":"edit","change":"edit","thappu":"edit","thapu":"edit","thavaru":"edit","thiruthu":"edit","thiruththu":"edit","thirutham":"edit","maathu":"edit","maatha":"edit","maathanum":"edit","தவறு":"edit","திருத்து":"edit","திருத்தம்":"edit","மாற்று":"edit","design":"designer","designer":"designer","layout":"designer","logo":"designer","format":"designer","template":"designer","label":"designer","labels":"designer","வடிவமைப்பு":"designer","user":"users","users":"users","staff":"users","login":"users","password":"users","permission":"users","permissions":"users","role":"users","roles":"users","cashier":"users","employee":"users","employees":"users","ஊழியர்":"users","screen":"screens","screens":"screens","screenshot":"screens","screenshots":"screens","photo":"screens","photos":"screens","picture":"screens","pictures":"screens","look":"screens","looks":"screens","திரை":"screens","hi":"greet","hii":"greet","hello":"greet","helo":"greet","hey":"greet","vanakkam":"greet","vanakam":"greet","namaste":"greet","namaskaram":"greet","வணக்கம்":"greet","thanks":"thanks","thank":"thanks","thx":"thanks","nandri":"thanks","nanri":"thanks","ok":"thanks","okay":"thanks","super":"thanks","great":"thanks","nice":"thanks","நன்றி":"thanks","சரி":"thanks","labio":"who","about":"who","company":"who","laneutraa":"who","software":"who","product":"who","yaaru":"who","yaar":"who","enna":"who","மென்பொருள்":"who","bye":"bye","goodbye":"bye","poitu":"bye","poyittu":"bye","varen":"bye","போய்":"bye","வருகிறேன்":"bye"},"marks":["enna","ennaa","evlo","evalo","evvalo","evvalavu","iruka","irukka","irukku","irukkaa","irukkuma","aaguma","aagumaa","agumaa","aagum","varuma","varumaa","varum","venum","vendum","venuma","panna","pannanum","pannalama","mudiyuma","mudiyum","epdi","eppadi","yeppadi","enga","engae","illa","illaya","sollunga","sollu","theriyuma","kidaikkuma","kidaikuma","unga","ungal","naan","enaku","enakku","kadai","kadaiku","kadaikku","vilai","ilavasam","seri","sari","apdi","appo","eppo","ethuku","ethukku","yen","vanakkam","nandri","kaattunga","pesanum","podanum","kattanum","aagutha","iruku","thaan","dhaan","ah","la","ku"],"entries":[{"id":"greet","keys":["greet"],"en":"Vanakkam! I can tell you about LaBio's prices, the free trial, printers, GST and more. Ask in English, தமிழ் or Tanglish, or tap a question below.","ta":"வணக்கம்! LaBio-வின் விலை, இலவச trial, printer, GST பற்றி சொல்ல முடியும். English, தமிழ் அல்லது Tanglish-இல் கேளுங்கள், அல்லது கீழே உள்ள கேள்வியைத் தொடுங்கள்."},{"id":"thanks","keys":["thanks"],"en":"You are welcome! Anything else you would like to know?","ta":"நன்றி! வேறு ஏதாவது தெரிய வேண்டுமா?"},{"id":"price","keys":["price"],"en":"Solo (1 computer): ₹199 a month or ₹1,990 a year. Shop (main PC + 2 counter PCs): ₹499 a month or ₹4,990 a year. Business (main PC + 5 counter PCs): ₹999 a month or ₹9,990 a year. Enterprise: price on request. Prices include GST. Yearly costs the same as ten months. Every plan can be tried free for 30 days, with no card or payment.","ta":"Solo (1 கணினி): மாதம் ₹199 அல்லது ஆண்டுக்கு ₹1,990. Shop (முதன்மைக் கணினி + 2 கவுண்டர் கணினி): மாதம் ₹499 அல்லது ஆண்டுக்கு ₹4,990. Business (முதன்மைக் கணினி + 5 கவுண்டர் கணினி): மாதம் ₹999 அல்லது ஆண்டுக்கு ₹9,990. Enterprise: விலைக்கு எங்களைத் தொடர்பு கொள்ளுங்கள். விலையில் GST சேர்க்கப்பட்டுள்ளது. ஆண்டுக் கட்டணம் பத்து மாதக் கட்டணத்துக்குச் சமம். எந்த plan-ஐயும் 30 நாட்கள் இலவசமாக முயற்சிக்கலாம்; card அல்லது பணம் தேவையில்லை.","link":["#pricing","See the plans","Plans-ஐப் பார்க்க"]},{"id":"trial","keys":["trial"],"en":"Yes. Install LaBio and start the 30-day free trial on the first screen with your shop name and e-mail. No card or payment is needed, and your data stays when you pay later.","ta":"ஆம். LaBio-வை நிறுவி, முதல் திரையில் உங்கள் கடைப் பெயர், e-mail கொடுத்து 30 நாள் இலவச trial-ஐத் தொடங்கலாம். Card அல்லது பணம் தேவையில்லை; பின்னர் பணம் செலுத்தினாலும் உங்கள் data அப்படியே இருக்கும்.","link":["#download","Download","பதிவிறக்க"]},{"id":"demo","keys":["demo"],"en":"We would be happy to show LaBio for your shop. Shall I take your details so our team can write to you?","ta":"உங்கள் கடைக்கு LaBio-வைக் காட்ட மகிழ்ச்சி. உங்கள் விவரங்களைப் பெற்று எங்கள் குழுவிடம் அனுப்பட்டுமா?","ask":true},{"id":"offline","keys":["offline"],"en":"LaBio works without the internet: billing, stock and reports all run on your computer. The internet is used only to start the trial, renew, send backups to your cloud and get updates.","ta":"LaBio internet இல்லாமலே வேலை செய்யும்: பில், இருப்பு, reports எல்லாம் உங்கள் கணினியிலேயே. Trial தொடங்க, renew செய்ய, cloud backup, updates-க்கு மட்டுமே internet தேவை."},{"id":"mobile","keys":["mobile"],"en":"LaBio runs on Windows computers. There is no phone, iPad or Mac app yet; bills are made on the shop's PC.","ta":"LaBio Windows கணினிகளில் இயங்கும். இப்போது phone, iPad, Mac app இல்லை; பில்கள் கடையின் கணினியில் போடப்படும்."},{"id":"windows","keys":["windows"],"en":"LaBio runs on Windows 10 and 11, and there is a separate installer for older Windows 7 computers. A basic PC with 4 GB of memory is enough.","ta":"LaBio Windows 10, 11-இல் இயங்கும்; பழைய Windows 7 கணினிகளுக்குத் தனி installer உண்டு. 4 GB memory உள்ள சாதாரண கணினி போதும்.","link":["#download","Download","பதிவிறக்க"]},{"id":"printer","keys":["printer"],"en":"Any Windows printer works: 58 mm and 80 mm thermal printers, dot matrix, and A4 or A5 printers. You can design your own bill and barcode labels inside LaBio.","ta":"எந்த Windows printer-உம் வேலை செய்யும்: 58 mm, 80 mm thermal, dot matrix, A4 / A5. உங்கள் பில், barcode label வடிவத்தை LaBio-விலேயே வடிவமைக்கலாம்."},{"id":"gst","keys":["gst"],"en":"Every bill line gets CGST and SGST (or IGST for another state). LaBio makes GSTR-1 and 3B figures, HSN summaries and Tally files, with checks before you file and one ZIP for your accountant.","ta":"ஒவ்வொரு பில் வரியிலும் CGST, SGST (வேறு மாநிலத்துக்கு IGST) கணக்கிடப்படும். GSTR-1, 3B, HSN summary, Tally files — file செய்யும் முன் சரிபார்ப்புடன், accountant-க்கு ஒரே ZIP-ஆக.","link":["#screens","See the screens","திரைகளைப் பார்க்க"]},{"id":"tamil","keys":["tamil"],"en":"Screens and bills are in Tamil and English. Search items by their Tamil or English name, and the voice assistant inside LaBio understands Tanglish.","ta":"திரைகளும் பில்களும் தமிழிலும் ஆங்கிலத்திலும். பொருட்களைத் தமிழ் அல்லது ஆங்கிலப் பெயரில் தேடலாம்; LaBio-வின் voice assistant Tanglish-ஐயும் புரிந்துகொள்ளும்."},{"id":"data","keys":["data"],"en":"Everything is kept on your own computer. Daily backups go to a USB drive, another PC or your own Google Drive. Your bills and customer details are never sent to us.","ta":"எல்லாம் உங்கள் கணினியிலேயே இருக்கும். தினசரி backup USB drive, வேறு கணினி அல்லது உங்கள் Google Drive-க்குச் செல்லும். உங்கள் பில்களும் வாடிக்கையாளர் விவரங்களும் எங்களுக்கு அனுப்பப்படுவதில்லை."},{"id":"counters","keys":["counters"],"en":"One main PC and counter PCs on your shop network, as many as your plan allows (Solo: 1 computer, Shop: main PC + 2 counter PCs, Business: main PC + 5 counter PCs). Hold a bill on one counter and finish it on another. You can move to a bigger plan at any time.","ta":"முதன்மைக் கணினியும், உங்கள் plan அனுமதிக்கும் அளவு கவுண்டர் கணினிகளும் கடை network-இல் (Solo: 1 கணினி, Shop: முதன்மைக் கணினி + 2 கவுண்டர் கணினி, Business: முதன்மைக் கணினி + 5 கவுண்டர் கணினி). ஒரு கவுண்டரில் hold செய்த பில்லை இன்னொன்றில் முடிக்கலாம். எப்போது வேண்டுமானாலும் பெரிய plan-க்கு மாறலாம்.","link":["#pricing","See the plans","Plans-ஐப் பார்க்க"]},{"id":"stock","keys":["stock"],"en":"Purchases, suppliers, batches with expiry dates, repacking and reorder lists. Every bill and purchase moves stock, so the count is always current.","ta":"கொள்முதல், suppliers, காலாவதி தேதியுடன் batches, repacking, reorder பட்டியல். ஒவ்வொரு பில்லும் கொள்முதலும் இருப்பை மாற்றும்; அதனால் இருப்பு எப்போதும் சரியாக இருக்கும்."},{"id":"billing","keys":["billing"],"en":"Scan barcodes or search in Tamil or English, put a bill on hold, and take cash, UPI, card or credit in one bill. Print on 58 or 80 mm thermal printers or A4. Sales History shows every bill with its cash, UPI and card amounts.","ta":"Barcode scan செய்யலாம் அல்லது தமிழ் / ஆங்கிலத்தில் தேடலாம்; பில்லை hold செய்யலாம்; ஒரே பில்லில் cash, UPI, card, கடன் எல்லாம் எடுக்கலாம். 58 / 80 mm thermal அல்லது A4-இல் அச்சிடலாம்."},{"id":"edit","keys":["edit","billing"],"en":"Made a mistake on a bill? Open it in Sales History and press Edit bill: change quantities, rates or payments, or remove and add items. LaBio first shows what will change (stock, GST, cash to give back or collect, the customer's due), asks for a reason, takes a backup and keeps the old version, and the bill prints as REVISED. The owner can also let chosen admins correct bills after the day is closed; that day's cash count stays as it was.","ta":"பில்லில் தவறா? Sales History-ல் அதைத் திறந்து Edit bill அழுத்துங்கள்: அளவு, விலை, பணம் செலுத்தும் முறையை மாற்றலாம், பொருளை நீக்கலாம் அல்லது சேர்க்கலாம். முதலில் என்ன மாறும் என்று LaBio காட்டும் (இருப்பு, GST, திருப்பித் தர / வாங்க வேண்டிய ரொக்கம், வாடிக்கையாளர் நிலுவை), காரணம் கேட்கும், backup எடுக்கும், பழைய பதிப்பை வைத்திருக்கும்; பில் REVISED என்று அச்சாகும். நாள் மூடிய பிறகும் திருத்த, உரிமையாளர் தேர்ந்த admin-களுக்கு அனுமதிக்கலாம்; அந்த நாளின் ரொக்கக் கணக்கு மாறாது."},{"id":"credit","keys":["credit"],"en":"Customer dues and receipts, expenses, cash in and out, and a day close that tells you what the cash drawer should hold.","ta":"வாடிக்கையாளர் நிலுவை, வரவுகள், செலவுகள், பணம் வரவு / செலவு, கல்லாப்பெட்டியில் எவ்வளவு இருக்க வேண்டும் என்று சொல்லும் நாள் முடிவு."},{"id":"offers","keys":["offers"],"en":"Buy two get one free, festival discounts, quantity prices and a separate rate for your regular customers.","ta":"இரண்டு வாங்கினால் ஒன்று இலவசம், பண்டிகைத் தள்ளுபடி, அளவுக்கேற்ற விலை, வழக்கமான வாடிக்கையாளர்களுக்குத் தனி விலை."},{"id":"install","keys":["install"],"en":"Download the installer for your Windows from the top of this page and run it; it takes about a minute. Start the free trial, add your items (or import from Excel) and print your first bill. No technician needed.","ta":"இந்தப் பக்கத்தின் மேலிருந்து உங்கள் Windows-க்கான installer-ஐப் பதிவிறக்கி இயக்குங்கள்; சுமார் ஒரு நிமிடம் ஆகும். இலவச trial-ஐத் தொடங்கி, பொருட்களைச் சேர்த்து (Excel-இலிருந்தும்), முதல் பில்லை அச்சிடுங்கள். Technician தேவையில்லை.","link":["#start","Getting started","தொடங்குவது எப்படி"]},{"id":"payment","keys":["payment"],"en":"Pay by UPI from the Licence screen inside LaBio; your licence renews by itself. You can choose monthly or yearly.","ta":"LaBio-வின் Licence திரையில் UPI மூலம் பணம் செலுத்தலாம்; licence தானாகவே புதுப்பிக்கப்படும். மாதாந்திரம் அல்லது ஆண்டுக்கு — உங்கள் விருப்பம்.","link":["#pricing","See the plans","Plans-ஐப் பார்க்க"]},{"id":"designer","keys":["designer"],"en":"Design your own bill and barcode labels: drag the parts into place and preview on 58 mm, 80 mm or A4 paper before printing.","ta":"உங்கள் பில், barcode label-ஐ நீங்களே வடிவமைக்கலாம்: பகுதிகளை இழுத்து வைத்து, 58 mm, 80 mm அல்லது A4-இல் அச்சிடும் முன் பார்க்கலாம்."},{"id":"users","keys":["users"],"en":"Each person gets their own login, and you choose what each one may do: owner, admin, sales and support roles, with limits on discounts and price changes.","ta":"ஒவ்வொருவருக்கும் தனி login; யார் என்ன செய்யலாம் என்று நீங்களே தீர்மானிக்கலாம் — owner, admin, sales, support, தள்ளுபடி / விலை மாற்றத்துக்கு வரம்புகளுடன்."},{"id":"screens","keys":["screens"],"en":"The \"See LaBio at work\" part of this page shows real LaBio screens. Tap a picture to see it full size.","ta":"இந்தப் பக்கத்தின் \"See LaBio at work\" பகுதியில் உண்மையான LaBio திரைகள் உள்ளன. படத்தைத் தொட்டால் முழு அளவில் தெரியும்.","link":["#screens","See the screens","திரைகளைப் பார்க்க"]},{"id":"support","keys":["support"],"en":"Already using LaBio? Help → Contact support inside the app reaches us with everything we need. Before you start, I can pass your question to our team; we usually answer the same day.","ta":"ஏற்கனவே LaBio பயன்படுத்துகிறீர்களா? App-இல் Help → Contact support மூலம் எங்களை அடையலாம். தொடங்கும் முன் உங்கள் கேள்வியை எங்கள் குழுவிடம் அனுப்ப முடியும்; பொதுவாக அதே நாளில் பதில் தருவோம்.","ask":true},{"id":"contact","keys":["contact"],"en":"Our e-mail is laneutraa@gmail.com. Write to us there for a demo, prices or any question; we usually reply the same day. Or I can take your details here and pass them to our team.","ta":"எங்கள் e-mail: laneutraa@gmail.com. Demo, விலை அல்லது எந்தக் கேள்விக்கும் அங்கே எழுதுங்கள்; பொதுவாக அதே நாளில் பதில் தருவோம். அல்லது உங்கள் விவரங்களை இங்கேயே பெற்று எங்கள் குழுவிடம் அனுப்புகிறேன்.","ask":true,"mail":true},{"id":"who","keys":["who"],"en":"LaBio is billing, GST and stock software for Indian shops, in Tamil and English. It runs on your Windows computer and works without the internet.","ta":"LaBio என்பது இந்தியக் கடைகளுக்கான பில், GST, இருப்பு மென்பொருள் — தமிழிலும் ஆங்கிலத்திலும். உங்கள் Windows கணினியில் இயங்கும்; internet இல்லாமலும் வேலை செய்யும்."},{"id":"faq0","keys":["offline"],"en":"No. Billing, stock and reports work fully offline. The internet is used only to start the trial, renew, send backups to your cloud and get updates."},{"id":"faq1","keys":["data"],"en":"On your own computer, in the LaBio folder. Backups go where you choose: a USB drive, another PC in the shop or your own Google Drive. Your bills and customer details are never sent to us."},{"id":"faq2","keys":["windows"],"en":"Yes. There is a separate installer for Windows 7, and LaBio is comfortable on a basic PC with 4 GB of memory."},{"id":"faq3","keys":["printer"],"en":"Any Windows printer: 58 mm and 80 mm thermal printers, dot matrix, and A4 or A5 laser and inkjet printers. Design your own bill and barcode labels inside LaBio."},{"id":"faq4","keys":["trial"],"en":"LaBio shows the plans on its licence screen. Pay by UPI and you carry on with all your data exactly as it was."},{"id":"faq5","keys":["counters"],"en":"Yes. Choose a bigger plan from the licence screen at any time; the days you already paid for are kept."},{"id":"feat0","keys":["billing"],"en":"Bills in seconds: Search by name in Tamil or English, scan barcodes, split payments between cash, UPI and card, and print on 58 or 80 mm thermal printers or A4."},{"id":"feat1","keys":["gst"],"en":"GST done right: CGST, SGST and IGST on every line, HSN summaries, GSTR-1 and 3B sheets and a Tally export for your accountant."},{"id":"feat2","keys":["stock"],"en":"Stock that adds up: Purchases, suppliers, batches with expiry, repacking and reorder lists. Every bill moves stock, so the count is always current."},{"id":"feat3","keys":["credit"],"en":"Credit and cash book: Customer dues and receipts, expenses, cash in and out, and a day close that tells you what the drawer should hold."},{"id":"feat4","keys":["offers","price"],"en":"Offers and customer rates: Buy two get one free, festival discounts, quantity prices and a separate rate for your regular customers."},{"id":"feat5","keys":["counters"],"en":"Several counters: One main PC and as many counter PCs as your plan allows, on your shop network. Hold a bill on one counter, finish it on another."},{"id":"feat6","keys":["data"],"en":"Your data stays with you: Everything is kept on your computer. Daily backups to a USB drive, another PC or your own cloud folder; nothing about your customers is sent anywhere."},{"id":"feat7","keys":["tamil"],"en":"Speaks your language: Screens and bills in Tamil and English, a voice assistant that understands Tanglish, and a bill designer for your own layout."},{"id":"name","keys":[],"en":"I am Labi, LaBio's little helper. I answer questions about LaBio from this page, in English, Tamil or Tanglish, and I can pass your enquiry to our team.","ta":"நான் லாபி, LaBio-வின் சிறிய உதவியாளர். இந்தப் பக்கத்திலிருந்து LaBio பற்றிய கேள்விகளுக்கு English, தமிழ், Tanglish-இல் பதில் தருவேன்; உங்கள் கேள்வியை எங்கள் குழுவிடமும் அனுப்புவேன்."},{"id":"how","keys":[],"en":"I am doing well, thank you! How can I help your shop today?","ta":"நன்றாக இருக்கிறேன், நன்றி! இன்று உங்கள் கடைக்கு எப்படி உதவலாம்?"},{"id":"datetime","keys":[],"en":"It is {now} in India.","ta":"இந்தியாவில் இப்போது {now}."},{"id":"can","keys":[],"en":"I can tell you LaBio's prices, the free trial, which printers and computers it needs, GST, stock and more. I can also take your details for a demo or a price.","ta":"LaBio-வின் விலை, இலவச trial, எந்த printer / கணினி தேவை, GST, இருப்பு பற்றிச் சொல்வேன். Demo அல்லது விலைக்கு உங்கள் விவரங்களையும் பெறுவேன்."},{"id":"bye","keys":["bye"],"en":"Bye! Come back any time. Vanakkam!","ta":"சென்று வாருங்கள்! எப்போது வேண்டுமானாலும் வாருங்கள். வணக்கம்!"}],"talk":[["name","\\b(your name|ur name|who are you|who r u|what are you|un ?per(u|a)? enna|unga ?per(u)? enna|unoda per(u)?|peyar enna|nee yaar|neenga yaar|yaar nee|what is labi|who is labi)\\b|பெயர் என்ன|நீ யார்|நீங்கள் யார்|உன் பெயர்|உங்கள் பெயர்"],["how","\\b(how are you|how r u|how do you do|eppadi irukk?(a|e|i)|eppadi iruk(k)?eenga|nalla irukk?(i|e)ngala|nalama|sowkiyama)\\b|எப்படி இருக்க|நலமா"],["datetime","\\b(what(?:'s| is)? (the )?(current |today'?s )?(date|time|day)|time now|today'?s date|date today|enna (neram|time|date|tedhi|thethi|kizhamai)|mani enna|ippo mani|inniku enna (kizhamai|date|tedhi|thethi))\\b|மணி என்ன|நேரம் என்ன|இன்று என்ன (தேதி|கிழமை)|என்ன தேதி|என்ன கிழமை"],["can","\\b(what can you do|what do you do|what can i ask|how can you help|help me|enna (seiya|panna) mudiyum|enna ellam kekkalam)\\b|^help$|என்ன செய்ய முடியும்|என்ன கேட்கலாம்"],["bye","^(bye|bye bye|good ?bye|see you|good night|poitu varen|poyittu varen)[.! ]*$|போய் வருகிறேன்"]]}, T = {"en":{"open":"Ask Labi","title":"Labi, the LaBio helper","sub":"Answers in English, தமிழ் or Tanglish","hello":"Vanakkam! I am Labi. I can answer questions about LaBio: prices, the free trial, printers, GST and more. Type, tap a question, or use the mic.","place":"Type your question…","send":"Send","clear":"Clear this chat (it is kept only on this device)","cleared":"Chat cleared.","mic":"Speak your question","micStop":"Stop listening","say":"Read answers aloud","close":"Close chat","lang":"தமிழ்","chips":[["Prices","price"],["Free trial","free trial"],["Works offline?","does it work offline"],["Printers","which printers"],["GST","gst returns"],["Your e-mail?","what is your email id"]],"none":"I am not sure about that one.","noneAsk":" I can pass your question to our team; they answer by e-mail, usually the same day.","noneMail":" Please write to us at {email}.","askYes":"Yes, take my details","askNo":"No, thanks","mailBtn":"Write an e-mail","more":"Anything else? You can also ask for a demo or a price for your shop.","steps":{"name":"Your name, please?","shop":"Your shop name? (Tap Skip if you prefer.)","email":"Your e-mail? Our answer goes there.","phone":"Your mobile number? (Optional; tap Skip.)","town":"Which town is the shop in? (Optional.)","message":"What would you like to know or ask? A few words are enough."},"skip":"Skip","useQ":"Use my question","bad":{"name":"Please type your name.","email":"That e-mail does not look right. Please check it.","phone":"Please type only the digits, or tap Skip.","message":"Please write a few words."},"check":"Please check before I send:","labels":{"name":"Name","shop":"Shop","email":"E-mail","phone":"Phone","town":"Town","message":"Message"},"sendNow":"Send it","change":"Change","cancel":"Cancel","sending":"Sending…","sent":"Sent. Our team will write to you at {email}.","failed":"It could not be sent just now. Please e-mail us at {email}.","cancelled":"All right, nothing was sent.","listen":"Listening… speak now.","micNote":"Your browser's speech service (Google, Apple or Microsoft) turns your voice into text.","micBlocked":"The microphone is blocked. Allow it for this site in your browser, or type instead.","micFail":"I could not hear that. Please try again or type.","noVoice":"This device has no Tamil voice, so Tamil answers are not read aloud."},"ta":{"open":"லாபியிடம் கேளுங்கள்","title":"லாபி உதவியாளர்","sub":"English, தமிழ், Tanglish-இல் பதில்கள்","hello":"வணக்கம்! நான் லாபி. LaBio பற்றிய கேள்விகளுக்குப் பதில் தருவேன்: விலை, இலவச trial, printer, GST மற்றும் பல. Type செய்யுங்கள், கேள்வியைத் தொடுங்கள், அல்லது mic-இல் பேசுங்கள்.","place":"உங்கள் கேள்வியை type செய்யுங்கள்…","send":"அனுப்பு","clear":"இந்த chat-ஐ அழி (இந்தச் சாதனத்தில் மட்டுமே வைக்கப்படுகிறது)","cleared":"Chat அழிக்கப்பட்டது.","mic":"கேள்வியைப் பேசுங்கள்","micStop":"கேட்பதை நிறுத்து","say":"பதில்களைப் படித்துக் காட்டு","close":"Chat-ஐ மூடு","lang":"English","chips":[["விலை","விலை"],["இலவச trial","இலவச trial"],["Internet இல்லாமல்?","internet இல்லாமல் வேலை செய்யுமா"],["Printer","printer"],["GST","gst"],["உங்கள் e-mail?","எந்த மெயில் முகவரி"]],"none":"அதைப் பற்றி எனக்கு உறுதியாகத் தெரியவில்லை.","noneAsk":" உங்கள் கேள்வியை எங்கள் குழுவிடம் அனுப்பலாம்; பொதுவாக அதே நாளில் e-mail-இல் பதில் தருவார்கள்.","noneMail":" {email}-க்கு எழுதுங்கள்.","askYes":"சரி, விவரங்களைத் தருகிறேன்","askNo":"வேண்டாம், நன்றி","mailBtn":"E-mail எழுத","more":"வேறு ஏதாவது? உங்கள் கடைக்கு demo அல்லது விலையும் கேட்கலாம்.","steps":{"name":"உங்கள் பெயர்?","shop":"கடையின் பெயர்? (வேண்டாமென்றால் Skip தொடுங்கள்.)","email":"உங்கள் e-mail? பதில் அங்கே வரும்.","phone":"Phone எண்? (விருப்பம்; Skip தொடலாம்.)","town":"கடை எந்த ஊரில்? (விருப்பம்.)","message":"என்ன தெரிய வேண்டும் அல்லது கேட்க வேண்டும்? சில வார்த்தைகள் போதும்."},"skip":"Skip","useQ":"என் கேள்வியையே அனுப்பு","bad":{"name":"உங்கள் பெயரை type செய்யுங்கள்.","email":"இந்த e-mail சரியாக இல்லை. சரிபார்க்கவும்.","phone":"எண்களை மட்டும் type செய்யுங்கள், அல்லது Skip தொடுங்கள்.","message":"சில வார்த்தைகள் எழுதுங்கள்."},"check":"அனுப்பும் முன் சரிபாருங்கள்:","labels":{"name":"பெயர்","shop":"கடை","email":"E-mail","phone":"Phone","town":"ஊர்","message":"செய்தி"},"sendNow":"அனுப்பு","change":"மாற்று","cancel":"ரத்து","sending":"அனுப்புகிறது…","sent":"அனுப்பப்பட்டது. எங்கள் குழு {email}-க்கு எழுதும்.","failed":"இப்போது அனுப்ப முடியவில்லை. {email}-க்கு e-mail செய்யுங்கள்.","cancelled":"சரி, எதுவும் அனுப்பப்படவில்லை.","listen":"கேட்கிறேன்… இப்போது பேசுங்கள்.","micNote":"உங்கள் browser-இன் பேச்சுச் சேவை (Google, Apple அல்லது Microsoft) உங்கள் குரலை எழுத்தாக மாற்றும்.","micBlocked":"Microphone தடுக்கப்பட்டுள்ளது. Browser-இல் இந்தத் தளத்துக்கு அனுமதி தாருங்கள், அல்லது type செய்யுங்கள்.","micFail":"சரியாகக் கேட்கவில்லை. மீண்டும் முயலுங்கள் அல்லது type செய்யுங்கள்.","noVoice":"இந்தச் சாதனத்தில் தமிழ்க் குரல் இல்லை; தமிழ்ப் பதில்கள் படித்துக் காட்டப்படாது."}}, HELLO = {"en":"","ta":""}, INBOX = "https://script.google.com/macros/s/AKfycbytNzE-r3g7hBZ2vY1cPcn49HA3bBtgVGFafjVQzrwiiz_RCo5GoOBnmc1RZ2b6EbfL8w/exec", EMAIL = "laneutraa@gmail.com", t0 = Date.now();
   var ENDS = "", OFFER_OPEN = !ENDS || new Date(Date.now() + 19800000).toISOString().slice(0, 10) <= ENDS;
-  var reply = function ti(e,t,a){let n=String(t||"").toLowerCase().trim(),i=/[஀-௿]/.test(n),s=n.replace(/[^a-z0-9஀-௿]+/g," ").split(" ").filter(Boolean),r=["kkuma","kuma","uma","ukku","kku","ku","la","le","um","aa","ah","va","ma","a","s"],l=[],c=0;for(let m of s){e.marks.indexOf(m)>=0&&c++;let S=e.words[m];if(!S&&/^[a-z]+$/.test(m)){for(let I of r)if(m.length>I.length+2&&m.slice(-I.length)===I&&e.words[m.slice(0,-I.length)]){S=e.words[m.slice(0,-I.length)];break}}if(!S&&/[஀-௿]/.test(m)){for(let I in e.words)if(I.length>=2&&/[஀-௿]/.test(I)&&m.indexOf(I)===0){S=e.words[I];break}}S&&l.indexOf(S)<0&&l.push(S)}let d=["the","is","does","do","how","what","can","i","my","it","much","for","which","are","will","you","your","there","any","about","need","have","want","work","works"],u=s.some(m=>d.indexOf(m)>=0),p=i||c>=1?"ta":u?"en":a,h=["price","trial","demo","offline","windows","mobile","printer","gst","data","counters","stock","billing","credit","offers","install","payment","contact","designer","users","screens"];if(e.talk&&!l.some(m=>h.indexOf(m)>=0)){for(let[m,S]of e.talk)if(new RegExp(S,"i").test(n)){for(let I=0;I<e.entries.length;I++)if(e.entries[I].id===m)return{lang:p,index:I,topics:l}}}let w=-1,g=0;return e.entries.forEach((m,S)=>{let I=0;for(let T of m.keys)l.indexOf(T)>=0&&I++;if(!I)return;let A=I*10+(I===m.keys.length?5:0)-m.keys.length;p==="ta"&&m.ta&&(A+=1),m.keys.length===1&&(m.keys[0]==="greet"||m.keys[0]==="thanks"||m.keys[0]==="who")&&l.length>1&&(A-=20),A>g&&(g=A,w=S)}),{lang:p,index:g>0?w:-1,topics:l}};
+  var reply = function Di(e,t,a){let n=String(t||"").toLowerCase().trim(),i=/[஀-௿]/.test(n),s=n.replace(/[^a-z0-9஀-௿]+/g," ").split(" ").filter(Boolean),r=["kkuma","kuma","uma","ukku","kku","ku","la","le","um","aa","ah","va","ma","a","s"],l=[],c=0;for(let f of s){e.marks.indexOf(f)>=0&&c++;let S=e.words[f];if(!S&&/^[a-z]+$/.test(f)){for(let I of r)if(f.length>I.length+2&&f.slice(-I.length)===I&&e.words[f.slice(0,-I.length)]){S=e.words[f.slice(0,-I.length)];break}}if(!S&&/[஀-௿]/.test(f)){for(let I in e.words)if(I.length>=2&&/[஀-௿]/.test(I)&&f.indexOf(I)===0){S=e.words[I];break}}S&&l.indexOf(S)<0&&l.push(S)}let d=["the","is","does","do","how","what","can","i","my","it","much","for","which","are","will","you","your","there","any","about","need","have","want","work","works"],u=s.some(f=>d.indexOf(f)>=0),p=i||c>=1?"ta":u?"en":a,h=["price","trial","demo","offline","windows","mobile","printer","gst","data","counters","stock","billing","credit","offers","install","payment","contact","designer","users","screens"];if(e.talk&&!l.some(f=>h.indexOf(f)>=0)){for(let[f,S]of e.talk)if(new RegExp(S,"i").test(n)){for(let I=0;I<e.entries.length;I++)if(e.entries[I].id===f)return{lang:p,index:I,topics:l}}}let m=-1,g=0;return e.entries.forEach((f,S)=>{let I=0;for(let T of f.keys)l.indexOf(T)>=0&&I++;if(!I)return;let A=I*10+(I===f.keys.length?5:0)-f.keys.length;p==="ta"&&f.ta&&(A+=1),f.keys.length===1&&(f.keys[0]==="greet"||f.keys[0]==="thanks"||f.keys[0]==="who")&&l.length>1&&(A-=20),A>g&&(g=A,m=S)}),{lang:p,index:g>0?m:-1,topics:l}};
   var box = document.getElementById('chat'), openBtn = document.querySelector('.chat-open'), log = box.querySelector('.chat-log'), chips = box.querySelector('.chat-chips');
   var form = box.querySelector('.chat-in'), input = form.querySelector('input'), micBtn = box.querySelector('.chat-mic'), sayBtn = box.querySelector('.chat-say'), langBtn = box.querySelector('.chat-lang'), note = box.querySelector('.chat-note');
   var lang = document.documentElement.lang === 'ta' ? 'ta' : 'en', started = false, flow = null, lastQ = '', asked = [], saying = false;
@@ -865,6 +1039,149 @@ fetch('https://api.github.com/repos/laneutraa/labio-releases/releases/latest').t
   if (w7) document.getElementById('dl-win7').href = w7;
   if (v) document.getElementById('dl-ver').textContent = v;
 }).catch(function () {});
+// motion: words rise in, parts appear as you scroll, a reading bar and tap ripples; with a mouse also tilting cards, buttons that lean toward the pointer, and Labi's eyes follow it
+(function () {
+  var root = document.documentElement;
+  var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches, fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  if (reduce || !('IntersectionObserver' in window) || !('requestAnimationFrame' in window)) return;
+  root.classList.add('fx'); if (fine) root.classList.add('fx-fine');
+  var REVEAL = 'section .intro, .feats > div, ol.steps li, .plan, .offer-plan, .period, .faq details, .facts li, .tour-grid, .ask aside, .ask form, .contact, .plans-note';
+  var TILT = '.plan, .feats > div, .panel .win';
+  var booted = false;
+
+  // a heading becomes one span per word (whole words, so Tamil letters are never split)
+  function splitWords(el) {
+    if (el.querySelector('.w')) return;
+    var i = 0;
+    (function walk(node) {
+      [].slice.call(node.childNodes).forEach(function (n) {
+        if (n.nodeType === 3) {
+          var frag = document.createDocumentFragment();
+          n.nodeValue.split(/(\s+)/).forEach(function (p) {
+            if (!p) return;
+            if (/^\s+$/.test(p)) { frag.appendChild(document.createTextNode(p)); return; }
+            var s = document.createElement('span'); s.className = 'w'; s.style.setProperty('--i', i++); s.textContent = p; frag.appendChild(s);
+          });
+          n.parentNode.replaceChild(frag, n);
+        } else if (n.nodeType === 1 && !n.classList.contains('w')) walk(n);
+      });
+    })(el);
+    el.classList.add('words');
+  }
+  var io = new IntersectionObserver(function (es) {
+    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+  function inView(el) { var r = el.getBoundingClientRect(); return r.top < innerHeight && r.bottom > 0; }
+  function scan() {
+    document.querySelectorAll('.hero h1').forEach(function (h) { splitWords(h); h.classList.add('in'); });
+    document.querySelectorAll('main h2').forEach(function (h) {
+      if (h.textContent.length > 160) return;
+      var fresh = !h.querySelector('.w'); splitWords(h);
+      if (h.classList.contains('in') || inView(h) && booted) h.classList.add('in'); else if (fresh) io.observe(h);
+    });
+    document.querySelectorAll(REVEAL).forEach(function (el) {
+      if (el.classList.contains('rv') || el.closest('.chat')) return;
+      var p = el.parentElement, k = p ? [].indexOf.call(p.children, el) : 0;
+      el.style.setProperty('--d', Math.min(k, 5) * 80 + 'ms'); el.classList.add('rv');
+      if (booted && inView(el)) el.classList.add('in'); else io.observe(el);
+    });
+  }
+  document.addEventListener('labio-lang', function () { if (booted) scan(); });
+
+  // the reading bar along the top
+  var bar = document.createElement('div'); bar.className = 'fx-progress'; bar.setAttribute('aria-hidden', 'true'); document.body.appendChild(bar);
+  var ticking = false;
+  function onScroll() {
+    if (ticking) return; ticking = true;
+    requestAnimationFrame(function () { var h = root.scrollHeight - innerHeight; bar.style.transform = 'scaleX(' + (h > 0 ? Math.min(1, scrollY / h) : 0) + ')'; ticking = false; });
+  }
+  addEventListener('scroll', onScroll, { passive: true });
+
+  // a ripple where you tap or click a button (touch too)
+  document.addEventListener('pointerdown', function (e) {
+    var b = e.target.closest && e.target.closest('.btn, .bar-dl, .period button, .ask button, .lang-btn, .tour-nav button, .claim, .theme-btn');
+    if (!b) return;
+    var r = b.getBoundingClientRect(), d = Math.max(r.width, r.height) * 2, w = document.createElement('span'), s = document.createElement('i');
+    w.className = 'fx-rip'; w.setAttribute('aria-hidden', 'true');
+    s.style.cssText = 'width:' + d + 'px;height:' + d + 'px;left:' + (e.clientX - r.left - d / 2) + 'px;top:' + (e.clientY - r.top - d / 2) + 'px';
+    w.appendChild(s); b.appendChild(w); setTimeout(function () { w.remove(); }, 650);
+  }, { passive: true });
+
+  // Labi looks where you point, and pulls a face when you press something
+  var lx = 0, ly = 0, lraf = 0, moodT = 0, homeT = 0, MOODS = ['happy', 'wink', 'wow'], last = '';
+  function lookNow() {
+    lraf = 0;
+    document.querySelectorAll('svg.labi-svg').forEach(function (f) {
+      var r = f.getBoundingClientRect(); if (!r.width) return;
+      var dx = lx - (r.left + r.width / 2), dy = ly - (r.top + r.height * .58), d = Math.sqrt(dx * dx + dy * dy) || 1, k = Math.min(1, d / 180);
+      f.querySelectorAll('.lb-pupil').forEach(function (p) { p.style.transform = 'translate(' + (dx / d * 2.6 * k).toFixed(2) + 'px,' + (dy / d * 2.4 * k).toFixed(2) + 'px)'; });
+    });
+  }
+  function look(x, y) { lx = x; ly = y; if (!lraf) lraf = requestAnimationFrame(lookNow); }
+  function home() { document.querySelectorAll('svg.labi-svg .lb-pupil').forEach(function (p) { p.style.transform = ''; }); }
+  function mood(m) { document.querySelectorAll('svg.labi-svg').forEach(function (f) { f.setAttribute('data-mood', m); }); }
+  document.addEventListener('click', function (e) {
+    if (!(e.target.closest && e.target.closest('a, button, summary'))) return;
+    var m = MOODS[(Math.random() * MOODS.length) | 0]; if (m === last) m = MOODS[(MOODS.indexOf(m) + 1) % MOODS.length];
+    last = m; mood(m); clearTimeout(moodT); moodT = setTimeout(function () { mood('normal'); }, 1200);
+  }, true);
+  document.addEventListener('pointerdown', function (e) {
+    if (e.pointerType === 'mouse') return;
+    look(e.clientX, e.clientY); clearTimeout(homeT); homeT = setTimeout(home, 1600);
+  }, { passive: true });
+
+  if (fine) {
+    var tiltEl = null, magEl = null, stage = document.querySelector('.stage');
+    function untilt(el) { el.style.transform = ''; el.style.removeProperty('--mx'); el.style.removeProperty('--my'); el.classList.remove('tilting'); }
+    document.addEventListener('pointermove', function (e) {
+      if (e.pointerType && e.pointerType !== 'mouse') return;
+      var mx = e.clientX, my = e.clientY, t = e.target && e.target.closest ? e.target : null;
+      look(mx, my);
+      var c = t && t.closest(TILT); if (c && !c.offsetWidth) c = null;
+      if (tiltEl && tiltEl !== c) untilt(tiltEl);
+      tiltEl = c;
+      if (c) {
+        var r = c.getBoundingClientRect(), px = (mx - r.left) / r.width, py = (my - r.top) / r.height, k = r.width > 520 ? 2.5 : 6;
+        c.classList.add('tilting');
+        c.style.transform = 'perspective(900px) rotateX(' + ((.5 - py) * k).toFixed(2) + 'deg) rotateY(' + ((px - .5) * k).toFixed(2) + 'deg) translateY(-4px)';
+        c.style.setProperty('--mx', (px * 100).toFixed(1) + '%'); c.style.setProperty('--my', (py * 100).toFixed(1) + '%');
+      }
+      var b = t && t.closest('.btn, .bar-dl'); if (b && !b.offsetWidth) b = null;
+      if (magEl && magEl !== b) magEl.style.translate = '';
+      magEl = b;
+      if (b) { var br = b.getBoundingClientRect(); b.style.translate = ((mx - br.left - br.width / 2) / br.width * 10).toFixed(1) + 'px ' + ((my - br.top - br.height / 2) / br.height * 8).toFixed(1) + 'px'; }
+      if (stage) { stage.style.setProperty('--px', (mx / innerWidth - .5).toFixed(3)); stage.style.setProperty('--py', (my / innerHeight - .5).toFixed(3)); }
+    }, { passive: true });
+    document.addEventListener('mouseleave', function () { if (tiltEl) untilt(tiltEl); if (magEl) magEl.style.translate = ''; tiltEl = magEl = null; home(); });
+  }
+
+  function boot() { scan(); onScroll(); booted = true; }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
+})();
+// sparkles behind the magic wand: a few at a time near the pointer, a small burst on a click (a mouse only, never with less motion)
+(function () {
+  if (!matchMedia('(hover: hover) and (pointer: fine)').matches || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var C = ['var(--gold)', 'var(--leaf)', 'var(--sage)', '#fcd34d'], alive = 0, lx = -999, ly = -999, lt = 0;
+  function spark(x, y, spread) {
+    if (alive > 22) return;
+    var s = document.createElement('span'), z = 6 + Math.random() * 8;
+    s.className = 'fx-spark'; s.setAttribute('aria-hidden', 'true');
+    s.style.left = (x - z / 2) + 'px'; s.style.top = (y - z / 2) + 'px'; s.style.width = s.style.height = z.toFixed(1) + 'px';
+    s.style.setProperty('--dx', ((Math.random() - .5) * spread).toFixed(1) + 'px'); s.style.setProperty('--dy', (8 + Math.random() * spread * .7).toFixed(1) + 'px');
+    s.style.setProperty('--c', C[(Math.random() * C.length) | 0]);
+    alive++; s.addEventListener('animationend', function () { s.remove(); alive--; });
+    document.body.appendChild(s);
+  }
+  document.addEventListener('pointermove', function (e) {
+    if (e.pointerType && e.pointerType !== 'mouse') return;
+    var now = e.timeStamp || Date.now();
+    if (now - lt > 30 && Math.abs(e.clientX - lx) + Math.abs(e.clientY - ly) > 16) { spark(e.clientX, e.clientY, 40); lx = e.clientX; ly = e.clientY; lt = now; }
+  }, { passive: true });
+  document.addEventListener('pointerdown', function (e) {
+    if (e.pointerType && e.pointerType !== 'mouse') return;
+    for (var i = 0; i < 6; i++) spark(e.clientX, e.clientY, 70);
+  }, { passive: true });
+})();
 </script>
 </body>
 </html>
